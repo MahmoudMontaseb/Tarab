@@ -10,7 +10,10 @@ Everything runs on `127.0.0.1` with no external API keys, no cloud calls, and no
 
 ## Demo
 
-<!-- Drag and drop tarb_demo_final.mp4 here in the GitHub README editor to embed the inline video player -->
+
+
+https://github.com/user-attachments/assets/738a366d-88ba-4e2b-bda8-70d907e0c41c
+
 
 ## Project Features
 
