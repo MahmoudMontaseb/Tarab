@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tarb"
+version = "0.1.0"
+description = "TARB: Offline content-based music recommendation using 54-feature SongDNA and exact cosine KNN"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "joblib>=1.3.0",
+    "librosa>=0.10.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "scipy>=1.11.0",
+    "soundfile>=0.12.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+whisper = [
+    "ctranslate2>=4.0.0",
+    "faster-whisper>=1.0.0",
+]
+lyrics = [
+    "huggingface_hub>=0.25.0",
+    "safetensors>=0.4.0",
+    "torch>=2.0.0",
+    "transformers>=4.45.0",
+]
+
+[project.scripts]
+tarb = "tarb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tarb*"]
+
+[tool.setuptools.package-data]
+tarb = ["static/*", "static/fonts/*", "static/js/*", "static/vendor/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

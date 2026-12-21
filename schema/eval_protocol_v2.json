@@ -1,0 +1,105 @@
+{
+  "protocol_version": "eval_protocol_v2",
+  "frozen_before_test_inspection": true,
+  "schema_version": "songdna_v1",
+  "settings_hash": "2885d4702bf563992df2984b36bc6bae51f4f76f449154e6fb264c7a21e45355",
+  "dataset": "FMA-small (8,000 30s MP3 tracks, 8 genres; 7,992 accepted unique tracks in catalog_features.csv)",
+  "baseline_compatibility": {
+    "v1_protocol_preserved": "tarb/schema/eval_protocol_v1.json and data/eval_m2/* remain completely unmodified",
+    "re_extraction": false
+  },
+  "split_policy": {
+    "source": "Official FMA tracks.csv ('set', 'split') partition (training / validation / test)",
+    "artist_disjoint_assertion": "Require zero artist_id overlap across all pairs of (training, validation, test)",
+    "expected_split_counts_after_deduplication": {
+      "training": 6392,
+      "validation": 800,
+      "development_total": 7192,
+      "test": 800,
+      "total_evaluated_pool": 7992
+    },
+    "development_splits": ["training", "validation"],
+    "test_split": "test"
+  },
+  "duplicate_handling": {
+    "identity_key": "audio_sha256",
+    "cross_split_policy": "Exclude ALL tracks whose audio_sha256 appears in more than one split from evaluation queries and candidate pools.",
+    "within_split_policy": "When an audio_sha256 appears multiple times within the same split, keep only the lowest track_id in evaluation queries and candidate pools."
+  },
+  "preprocessing_and_fitting_policy": {
+    "validation_tuning": "Fit all v1/v2 transformers and offline audio-only RBF-SVM strictly on deduplicated training split (6,392 tracks); transform development pool (7,192 tracks) and validation queries (800 tracks).",
+    "test_evaluation": "Fit all v1/v2 transformers and offline audio-only RBF-SVM strictly on deduplicated development split (training + validation = 7,192 tracks); transform candidate pool and test queries strictly from their 54 raw SongDNA audio features. Zero test features and zero test genre labels enter fitting or cold-start inference."
+  },
+  "retrieval_evaluation": {
+    "k": 10,
+    "metric": "Genre Agreement@10 (Genre Precision@10)",
+    "distance": "Exact float64 cosine distance with deterministic (cosine_distance ASC, track_id ASC) tie-breaking",
+    "exclusions": [
+      "query track_id",
+      "all candidates sharing query artist_id",
+      "all cross-split duplicate audio_sha256 recordings and non-canonical within-split duplicates"
+    ],
+    "validation_candidate_pool": "deduplicated (training U validation) = 7,192 tracks",
+    "test_candidate_pool": "deduplicated (training U validation U test) = 7,992 tracks",
+    "sensitivity_test_candidate_pool": "deduplicated (training U validation) = 7,192 tracks only",
+    "cold_start_models": {
+      "raw_audio_only_v1": {
+        "description": "Baseline v1 z-score AudioPreprocessor + exact Cosine KNN on raw 54-D SongDNA.",
+        "uses_query_genre_metadata": false,
+        "uses_candidate_genre_metadata_at_inference": false
+      },
+      "enhanced_audio_only": {
+        "description": "Unsupervised key-invariant descending sort of chroma_00_mean..chroma_11_mean per track (preserving 54 features) -> Yeo-Johnson PowerTransformer(method='yeo-johnson', standardize=True) -> L2 row normalization (a_tilde = z / ||z||_2) -> exact Cosine KNN. Zero genre labels used in fitting or querying.",
+        "uses_query_genre_metadata": false,
+        "uses_candidate_genre_metadata_at_inference": false
+      },
+      "cold_start_audio_inferred_knn": {
+        "description": "100% cold-start audio-only retrieval at query and indexing time. Fit SVC(kernel='rbf', C=C*, gamma='scale', probability=True, random_state=20261231) strictly on un-L2-normalized key-invariant power-transformed (Z_train, genre_train) for validation tuning and (Z_dev, genre_dev) for test evaluation. Represent EVERY track (queries and all candidates including unseen test tracks) strictly from its 54 raw SongDNA features as v(x_audio) = [a_tilde(x_audio), alpha * p_hat(genre | x_audio)]. Rank with exact CosineKNNIndex.",
+        "uses_query_genre_metadata": false,
+        "uses_candidate_genre_metadata_at_inference": false,
+        "tuning_grid": {
+          "svm_c": [1.0, 3.0],
+          "alpha": [0.25, 0.5, 1.0, 1.5, 2.0]
+        },
+        "selection_rule": "Maximize mean validation Genre Agreement@10 on validation queries against development pool (excluding self and same-artist). Break exact ties by smallest C, then smallest alpha."
+      }
+    },
+    "non_cold_start_metadata_reference": {
+      "l2_catalog_fused_knn": {
+        "description": "Non-cold-start catalog metadata reference curve [a_tilde, w * genre_onehot] where explicit catalog genre metadata is supplied for both query and candidates.",
+        "metric_label": "Metadata-Assisted Genre Agreement@10 (non-cold-start reference)",
+        "uses_query_genre_metadata": true,
+        "uses_candidate_genre_metadata_at_inference": true,
+        "weights": [0.5, 1.0, 2.0]
+      }
+    },
+    "uncertainty_intervals": {
+      "method": "95% percentile bootstrap CI",
+      "resamples": 10000,
+      "seed": 20261231,
+      "artist_clustered_bootstrap": true,
+      "paired_comparisons": [
+        "cold_start_audio_inferred_knn - raw_audio_only_v1",
+        "enhanced_audio_only - raw_audio_only_v1",
+        "cold_start_audio_inferred_knn - enhanced_audio_only"
+      ]
+    },
+    "sanity_samples_seed": 20261231
+  },
+  "acoustic_findings_v2": {
+    "feature_space": "54-D standardized audio-only space transformed by the development-fitted v1 AudioPreprocessor (N = 7,992 deduplicated catalog, plus N = 7,192 development-only sensitivity check)",
+    "compactness_metrics": [
+      "Global Single-Centroid Compactness: mean cosine distance to each genre's L2-normalized centroid (reproducing v1)",
+      "Local 10-NN Intra-Genre Compactness: mean cosine distance from each track to its k = 10 nearest same-genre, different-artist neighbors (95% bootstrap CI, B = 10,000, seed = 20261231)"
+    ],
+    "popularity_analysis": {
+      "target": "FMA ('track', 'listens') loaded strictly outside the retrieval path",
+      "univariate_spearman_features": [
+        "tempo_bpm",
+        "spectral_centroid_mean",
+        "spectral_rolloff_mean"
+      ],
+      "multivariate_model": "Ridge(alpha=10.0) on dev-standardized 54-D audio features predicting log1p(listens), fitted strictly on development and evaluated (R^2) on test"
+    }
+  }
+}

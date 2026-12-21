@@ -1,0 +1,13 @@
+{
+  "schema": "whisper_music_v4",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "Welcome to McPribe you like to try value mail we got a special on still plus an\neyepiece deal that comes with a coat banana clip blows fill off Broadway and\npark place the scope move it around so you spit like me fine wine refinery all\nthose everywhere like green giant peas that's number one wrap it up to go\npop toes keep the flame on low with pop balls got me rolling dope with five\nStars like the chef on cream",
+  "vocal_duration_s": 26.92,
+  "word_count": 84,
+  "reason": "ok",
+  "latency_seconds": 8.7401,
+  "generated_at_utc": "2026-12-17T23:31:51.850331+00:00"
+}

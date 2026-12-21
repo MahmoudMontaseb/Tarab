@@ -1,0 +1,531 @@
+{
+  "protocol_version": "eval_protocol_v1",
+  "schema_version": "songdna_v1",
+  "k": 10,
+  "genre_order": [
+    "Electronic",
+    "Experimental",
+    "Folk",
+    "Hip-Hop",
+    "Instrumental",
+    "International",
+    "Pop",
+    "Rock"
+  ],
+  "artist_counts_by_split": {
+    "training": 1886,
+    "validation": 219,
+    "test": 202
+  },
+  "split_counts_after_deduplication": {
+    "training": 6392,
+    "validation": 800,
+    "development_total": 7192,
+    "test": 800,
+    "total_evaluated_pool": 7992
+  },
+  "duplicate_handling": {
+    "input_accepted_tracks": 7992,
+    "evaluated_unique_tracks": 7992,
+    "cross_split_duplicate_hashes_excluded": 0,
+    "cross_split_tracks_excluded_count": 0,
+    "cross_split_tracks_excluded_ids": [],
+    "within_split_extra_tracks_excluded_count": 0,
+    "within_split_extra_tracks_excluded_ids": [],
+    "total_excluded_duplicate_tracks": 0
+  },
+  "validation_tuning": {
+    "scaler_fit_split": "training_only",
+    "query_count": 800,
+    "candidate_pool_size": 7192,
+    "audio_only_val_genre_precision_at_10": 0.35887500000000006,
+    "genre_only_val_genre_precision_at_10": 1.0,
+    "grid_results": [
+      {
+        "fusion_weight": 0.25,
+        "validation_genre_precision_at_10": 0.365625
+      },
+      {
+        "fusion_weight": 0.5,
+        "validation_genre_precision_at_10": 0.386625
+      },
+      {
+        "fusion_weight": 1.0,
+        "validation_genre_precision_at_10": 0.465875
+      },
+      {
+        "fusion_weight": 1.5,
+        "validation_genre_precision_at_10": 0.585125
+      },
+      {
+        "fusion_weight": 2.0,
+        "validation_genre_precision_at_10": 0.72375
+      },
+      {
+        "fusion_weight": 3.0,
+        "validation_genre_precision_at_10": 0.922625
+      },
+      {
+        "fusion_weight": 4.0,
+        "validation_genre_precision_at_10": 0.9852500000000001
+      },
+      {
+        "fusion_weight": 6.0,
+        "validation_genre_precision_at_10": 0.9996250000000001
+      },
+      {
+        "fusion_weight": 8.0,
+        "validation_genre_precision_at_10": 1.0
+      }
+    ],
+    "selected_fusion_weight": 8.0,
+    "selected_val_genre_precision_at_10": 1.0
+  },
+  "test_evaluation_primary": {
+    "scaler_fit_split": "development_only (training + validation)",
+    "candidate_pool": "deduplicated (training U validation U test) minus {self, same_artist}",
+    "query_count": 800,
+    "candidate_pool_size": 7992,
+    "selected_fusion_weight": 8.0,
+    "note_on_genre_agreement": "Genre Precision@10 measures top-genre agreement between query and retrieved neighbors. Because genre_only and audio_plus_genre include top-genre metadata as an input feature, their scores reflect genre agreement rather than an independent acoustic-only accuracy.",
+    "models": {
+      "audio_only": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.28987500000000005,
+          "ci_low": 0.27125,
+          "ci_high": 0.3085,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.28987500000000005,
+          "ci_low": 0.23658485183376599,
+          "ci_high": 0.3540764536150955,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 0.353,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 0.18400000000000002,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 0.16400000000000003,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 0.518,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 0.316,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 0.30000000000000004,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 0.11599999999999998,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 0.36800000000000005,
+            "n_queries": 100
+          }
+        }
+      },
+      "genre_only": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          }
+        }
+      },
+      "audio_plus_genre_w=8": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          }
+        }
+      }
+    },
+    "paired_differences": {
+      "audio_plus_genre_minus_audio_only": {
+        "comparison": "audio_plus_genre_w=8 - audio_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.710125,
+          "ci_low": 0.6915,
+          "ci_high": 0.72875,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.710125,
+          "ci_low": 0.6459235463849046,
+          "ci_high": 0.7634151481662341,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 785,
+        "queries_tied": 15,
+        "queries_worse": 0
+      },
+      "audio_plus_genre_minus_genre_only": {
+        "comparison": "audio_plus_genre_w=8 - genre_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 0,
+        "queries_tied": 800,
+        "queries_worse": 0
+      },
+      "audio_only_minus_genre_only": {
+        "comparison": "audio_only - genre_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": -0.710125,
+          "ci_low": -0.72875,
+          "ci_high": -0.6915,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": -0.710125,
+          "ci_low": -0.7634151481662341,
+          "ci_high": -0.6459235463849046,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 0,
+        "queries_tied": 15,
+        "queries_worse": 785
+      }
+    }
+  },
+  "test_evaluation_sensitivity_dev_pool_only": {
+    "candidate_pool": "deduplicated (training U validation) minus {same_artist}",
+    "query_count": 800,
+    "candidate_pool_size": 7192,
+    "selected_fusion_weight": 8.0,
+    "models": {
+      "audio_only": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.29175,
+          "ci_low": 0.27325,
+          "ci_high": 0.31024999999999997,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.29175,
+          "ci_low": 0.23777236862562187,
+          "ci_high": 0.3566686046511627,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 0.35400000000000004,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 0.19000000000000003,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 0.16600000000000004,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 0.52,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 0.313,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 0.31100000000000005,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 0.11999999999999998,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 0.36000000000000015,
+            "n_queries": 100
+          }
+        }
+      },
+      "genre_only": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          }
+        }
+      },
+      "audio_plus_genre_w=8": {
+        "metric_label": "Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "per_genre": {
+          "Electronic": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Experimental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Folk": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Hip-Hop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Instrumental": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "International": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Pop": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          },
+          "Rock": {
+            "mean_genre_precision_at_10": 1.0,
+            "n_queries": 100
+          }
+        }
+      }
+    },
+    "paired_differences": {
+      "audio_plus_genre_minus_audio_only": {
+        "comparison": "audio_plus_genre_w=8 - audio_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.70825,
+          "ci_low": 0.68975,
+          "ci_high": 0.7267500000000001,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.70825,
+          "ci_low": 0.6433313953488372,
+          "ci_high": 0.7622276313743782,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 785,
+        "queries_tied": 15,
+        "queries_worse": 0
+      },
+      "audio_plus_genre_minus_genre_only": {
+        "comparison": "audio_plus_genre_w=8 - genre_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 0,
+        "queries_tied": 800,
+        "queries_worse": 0
+      },
+      "audio_only_minus_genre_only": {
+        "comparison": "audio_only - genre_only",
+        "metric_label": "Paired Difference in Genre Agreement (Genre Precision@10)",
+        "query_bootstrap_95ci": {
+          "mean": -0.70825,
+          "ci_low": -0.7267500000000001,
+          "ci_high": -0.68975,
+          "n": 800
+        },
+        "artist_clustered_bootstrap_95ci": {
+          "mean": -0.70825,
+          "ci_low": -0.7622276313743782,
+          "ci_high": -0.6433313953488372,
+          "n_queries": 800,
+          "n_artists": 202
+        },
+        "queries_improved": 0,
+        "queries_tied": 15,
+        "queries_worse": 785
+      }
+    }
+  },
+  "artifacts": {
+    "eval_results_json": "..\\data\\eval_m2\\eval_results.json",
+    "eval_scaler_dev_json": "..\\data\\eval_m2\\eval_scaler_dev.json",
+    "catalog_preprocessed_dev_csv": "..\\data\\eval_m2\\catalog_preprocessed_dev.csv"
+  }
+}

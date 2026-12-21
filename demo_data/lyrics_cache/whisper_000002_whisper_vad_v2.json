@@ -1,0 +1,13 @@
+{
+  "schema": "whisper_vad_v2",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "To make welcome to make rob you you like to try value mail. We got a special on still plus an eyepiece deal\nThat comes with a coat banana clip loads fill off Broadway and pop place the scope move it around\nSo you spit like me fine wine refinery all those everywhere like green giant peas\nThat's number one wrap it up to go pop toes keep the flame on low with pop balls with five stars like the chef on cream\nCool whips hit big Mac machines tips for",
+  "vocal_duration_s": 29.66,
+  "word_count": 92,
+  "reason": "ok",
+  "latency_seconds": 8.3309,
+  "generated_at_utc": "2026-12-17T18:36:30.038748+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "whisper_music_v4",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "It got it's go, it goes, it got it's go, I don't know what I'm doin', just push it\nMy crew's like Pink Floyd, tracked up a 10, us and them\nYou start with me and they jumpin', you won't even care if the UN says no\nPlay American like I thought he had a weapon on, if H&R blocks I'll shovel the snow\nAll year round, Brindlin' brothers, clowns and others\nWord to your mother, I might slice vanilla chai, your best style, it's a real life\nAnd you dice clay, new ports take me away",
+  "vocal_duration_s": 30.0,
+  "word_count": 105,
+  "reason": "ok",
+  "latency_seconds": 8.1691,
+  "generated_at_utc": "2026-12-17T23:32:00.056206+00:00"
+}

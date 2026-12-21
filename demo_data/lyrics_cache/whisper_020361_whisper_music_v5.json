@@ -1,0 +1,58 @@
+{
+  "schema": "whisper_music_v5",
+  "detector": "v6_multipass",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "Oh, love me when you're all alone",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 5.28,
+      "text": "Oh, love me when you're all alone",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.28,
+          "w": "Oh,"
+        },
+        {
+          "s": 0.28,
+          "e": 1.0,
+          "w": "love"
+        },
+        {
+          "s": 1.0,
+          "e": 1.7,
+          "w": "me"
+        },
+        {
+          "s": 1.7,
+          "e": 3.5,
+          "w": "when"
+        },
+        {
+          "s": 3.5,
+          "e": 3.8,
+          "w": "you're"
+        },
+        {
+          "s": 3.8,
+          "e": 4.16,
+          "w": "all"
+        },
+        {
+          "s": 4.16,
+          "e": 5.28,
+          "w": "alone"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 5.28,
+  "word_count": 8,
+  "reason": "ok",
+  "latency_seconds": 6.961,
+  "generated_at_utc": "2026-12-19T11:29:10.230665+00:00"
+}

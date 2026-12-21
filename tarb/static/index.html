@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طَرب · Tarb Song DNA</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="preload" href="/fonts/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/ReemKufi-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/vendor/gsap.min.js" defer></script>
+</head>
+<body>
+  <canvas id="bg-wave-canvas" class="bg-wave-canvas" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#dna-stage">Skip to Song DNA</a>
+
+  <div class="bento-shell" id="app-shell">
+    <!-- Integrated Top Studio Masthead -->
+    <header class="top-bar">
+      <div class="top-left">
+        <!-- Preserved طرب Application Logo -->
+        <a class="brand-mark" id="wordmark-link" href="#analyze" aria-label="Tarb (طَرب), home">
+          <span class="brand-wordmark-wrap" id="brand-eq">
+            <span class="tah-eq-stack" aria-hidden="true">
+              <span class="tah-eq-bar tah-eq-5"></span>
+              <span class="tah-eq-bar tah-eq-4"></span>
+              <span class="tah-eq-bar tah-eq-3"></span>
+              <span class="tah-eq-bar tah-eq-2"></span>
+              <span class="tah-eq-bar tah-eq-1"></span>
+            </span>
+            <span class="tah-fatha" aria-hidden="true"></span>
+            <span class="wordmark-ar" lang="ar" dir="rtl">طرب</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="nav-dock" id="nav-dock" aria-label="Primary">
+        <span class="nav-dock-slider" id="nav-dock-slider" aria-hidden="true"></span>
+        <button type="button" class="nav-pill active" data-view="analyze" aria-current="page">Analyze</button>
+        <button type="button" class="nav-pill" data-view="catalog">Catalog</button>
+        <button type="button" class="nav-pill" data-view="history">History</button>
+        <button type="button" class="nav-pill" data-view="licenses">Licenses</button>
+      </nav>
+
+      <div class="top-right">
+        <form class="search-form" id="catalog-search-form" autocomplete="off" role="search">
+          <label class="sr-only" for="catalog-search-input">Search title, artist, or ID</label>
+          <svg class="icon search-icon" aria-hidden="true"><use href="/icons.svg#icon-search"></use></svg>
+          <input
+            type="search"
+            id="catalog-search-input"
+            class="search-input"
+            placeholder="Search title, artist, or ID"
+            aria-autocomplete="list"
+            aria-controls="search-results-popover"
+          >
+          <kbd class="kbd-chip" aria-hidden="true">/</kbd>
+          <div class="search-popover" id="search-results-popover" role="listbox" aria-label="Catalog search results" hidden></div>
+        </form>
+
+        <button type="button" class="btn-upload-capsule upload-cta" id="upload-cta" aria-label="Upload 30s clip">
+          <svg class="icon icon-badge" aria-hidden="true"><use href="/icons.svg#icon-upload"></use></svg>
+          <span id="upload-cta-label">Upload 30s clip</span>
+        </button>
+        <input
+          type="file"
+          id="file-input"
+          class="sr-only"
+          accept=".mp3,.wav,.flac,.ogg,audio/mpeg,audio/wav,audio/flac,audio/ogg"
+        >
+      </div>
+    </header>
+
+    <!-- Main Full-Bleed Architectural Studio Workspace -->
+    <main class="bento-main" id="main-col">
+      <!-- VIEW 1: ANALYZE (Split-Canvas Studio: Left Song DNA + Lyrics | Right Matched Tracks Ledger) -->
+      <div class="analyze-bento" id="view-analyze">
+        <div class="left-bento-stack" id="left-bento-stack">
+          <!-- Preserved Song DNA Waves Stage inside New Architectural Frame -->
+          <section class="bento-card dna-stage" id="dna-stage" tabindex="-1" aria-label="Song DNA Stage">
+            <div class="stage-header-row">
+              <div class="stage-heading-group">
+                <div class="stage-title-line">
+                  <div class="marquee-viewport stage-title-viewport" id="stage-title-viewport">
+                    <h1 class="stage-title marquee-track" id="stage-title">Song DNA</h1>
+                  </div>
+                  <div class="marquee-viewport stage-artist-viewport" id="stage-artist-viewport">
+                    <span class="stage-artist marquee-track" id="stage-artist">Drop a clip or search by track ID</span>
+                  </div>
+                </div>
+                <div class="stage-sub-meta" id="stage-long-notice" hidden></div>
+              </div>
+
+              <div class="stage-tabs" role="tablist" aria-label="Stage view">
+                <button
+                  type="button"
+                  role="tab"
+                  id="tab-dna"
+                  class="stage-tab"
+                  aria-selected="true"
+                  aria-controls="panel-dna"
+                  data-stage-tab="dna"
+                >DNA Wave</button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="tab-radar"
+                  class="stage-tab"
+                  aria-selected="false"
+                  aria-controls="panel-radar"
+                  data-stage-tab="radar"
+                  tabindex="-1"
+                >7-Axis Radar</button>
+              </div>
+            </div>
+
+            <!-- TAB 1: PRESERVED LIVE 3D SONG DNA WAVES -->
+            <div class="stage-panel stage-panel-dna" id="panel-dna" role="tabpanel" aria-labelledby="tab-dna">
+              <div class="stage-viewport" id="stage-viewport">
+                <canvas
+                  id="dna-canvas"
+                  class="dna-canvas"
+                  role="img"
+                  aria-label="Song DNA 3D ribbon visualizer ready for a clip"
+                ></canvas>
+
+                <div class="stage-overlay stage-overlay-idle" id="overlay-idle">
+                  <p class="overlay-headline">Drop a 30s audio clip</p>
+                  <p class="overlay-sub">MP3, WAV, FLAC, or OGG · 5–30 s analyzed · max 15 MB</p>
+                  <button type="button" class="btn-secondary" id="sample-track-btn">Load sample track</button>
+                </div>
+
+                <div class="stage-overlay stage-overlay-drag" id="overlay-drag" hidden>
+                  <p class="overlay-headline">Release to analyze</p>
+                  <p class="overlay-sub">Analyzed locally on 127.0.0.1 · nothing leaves your machine</p>
+                </div>
+
+                <div class="stage-overlay stage-overlay-upload" id="overlay-upload" hidden>
+                  <div class="upload-line-track" aria-hidden="true">
+                    <div class="upload-line-fill" id="upload-line-fill"></div>
+                  </div>
+                  <p class="overlay-status mono" id="upload-status-text">Uploading clip · 0%</p>
+                </div>
+
+                <div class="stage-overlay stage-overlay-analyzing" id="overlay-analyzing" hidden>
+                  <p class="overlay-status mono" id="analyzing-status-text">Analyzing Song DNA… 0.0 s</p>
+                </div>
+
+                <div class="stage-overlay stage-overlay-error" id="overlay-error" hidden>
+                  <div class="error-inline">
+                    <svg class="icon error-icon" aria-hidden="true"><use href="/icons.svg#icon-alert"></use></svg>
+                    <p class="error-message" id="error-message-text"></p>
+                  </div>
+                  <div class="error-actions">
+                    <button type="button" class="btn-secondary" id="error-choose-btn">Choose another file</button>
+                    <button type="button" class="btn-secondary" id="error-retry-btn" hidden>Retry</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 2: 7-AXIS RADAR -->
+            <div class="stage-panel stage-panel-radar" id="panel-radar" role="tabpanel" aria-labelledby="tab-radar" hidden>
+              <div class="radar-head">
+                <div class="radar-legend">
+                  <span class="radar-legend-item">
+                    <svg class="legend-swatch" viewBox="0 0 18 4" aria-hidden="true">
+                      <line x1="0" y1="2" x2="18" y2="2" stroke="#F4F4F5" stroke-width="2"/>
+                    </svg>
+                    <span id="radar-source-label">Source track</span>
+                  </span>
+                  <span class="radar-legend-item">
+                    <svg class="legend-swatch" viewBox="0 0 18 4" aria-hidden="true">
+                      <line class="legend-line-neighbor" x1="0" y1="2" x2="18" y2="2" stroke-width="2" stroke-dasharray="6 3"/>
+                    </svg>
+                    <span id="radar-neighbor-label">Matched neighbor</span>
+                  </span>
+                </div>
+                <p class="radar-hint" id="radar-hint">Pick a match on the right to compare.</p>
+              </div>
+
+              <div class="radar-grid">
+                <div class="radar-svg-wrap">
+                  <svg id="radar-svg" class="radar-svg" viewBox="0 0 480 340" role="img" aria-label="Seven-axis Song DNA radar comparison">
+                    <g id="radar-grid-rings"></g>
+                    <polygon id="radar-poly-source" class="radar-poly-source" points=""></polygon>
+                    <polygon id="radar-poly-neighbor" class="radar-poly-neighbor" points=""></polygon>
+                    <g id="radar-dots-source"></g>
+                    <g id="radar-dots-neighbor"></g>
+                    <g id="radar-labels"></g>
+                  </svg>
+                </div>
+
+                <div class="radar-table-wrap">
+                  <table class="radar-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Axis</th>
+                        <th scope="col" class="mono-col">Source</th>
+                        <th scope="col" class="mono-col">Neighbor</th>
+                        <th scope="col" class="mono-col">Norm %</th>
+                      </tr>
+                    </thead>
+                    <tbody id="radar-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stage Footer: Color-Only Genre Ratios with Hover Tooltip + Acoustic Readouts -->
+            <div class="stage-bottom-row" id="stage-footer" hidden>
+              <div class="genre-inline-list" id="genre-pills" aria-label="Clip genre blend"></div>
+
+              <div class="stage-readouts mono" id="stage-readouts">
+                <span class="readout-item" id="readout-tempo" title="Estimated beat-tracked tempo in beats per minute.">
+                  <span class="readout-val" id="readout-tempo-val">—</span>
+                </span>
+                <span class="readout-sep" aria-hidden="true">/</span>
+                <span class="readout-item" id="readout-brightness" title="Mean spectral centroid frequency (center of spectral mass).">
+                  <span class="readout-val" id="readout-brightness-val">—</span>
+                </span>
+                <span class="readout-sep" aria-hidden="true">/</span>
+                <span class="readout-item" id="readout-energy" title="Mean time-domain frame RMS amplitude (linear full-scale).">
+                  <span class="readout-val" id="readout-energy-val">—</span>
+                </span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Full-Bleed Chromatic Lyrics Deck (Dynamic Genre-Themed Surface) -->
+          <section class="bento-card lyrics-card" id="lyrics-studio" aria-label="Live synced and AI-generated lyrics">
+            <div class="lyrics-card-head">
+              <div class="lyrics-card-title-wrap">
+                <h2 class="lyrics-eyebrow" title="Live vocal transcription or SongDNA-conditioned lyrics">Lyrics</h2>
+                <span class="lyrics-target-name" id="lyrics-target-name"></span>
+              </div>
+
+              <div class="lyrics-head-controls">
+                <div class="lang-pill-toggle" role="radiogroup" aria-label="Lyrics language">
+                  <label class="lang-opt">
+                    <input type="radio" name="lyric-lang" value="en" checked>
+                    <span>EN</span>
+                  </label>
+                  <span class="lang-slash" aria-hidden="true">/</span>
+                  <label class="lang-opt">
+                    <input type="radio" name="lyric-lang" value="ar">
+                    <span>AR</span>
+                  </label>
+                </div>
+                <button
+                  type="button"
+                  class="btn-lyrics-icon"
+                  id="lyrics-focus-btn"
+                  aria-label="Expand full-screen lyrics focus"
+                  aria-pressed="false"
+                  title="Expand lyrics focus (F)"
+                >
+                  <svg class="icon icon-xs" id="lyrics-focus-icon" aria-hidden="true"><use href="/icons.svg#icon-expand"></use></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="lyrics-error-banner" id="lyrics-error" role="alert" hidden>
+              <span class="lyrics-error-msg" id="lyrics-error-text"></span>
+              <button type="button" class="lyrics-retry-chip" id="lyrics-retry-btn">Retry</button>
+            </div>
+
+            <div class="lyrics-body-scroll" id="lyrics-output" dir="auto" lang="en"></div>
+
+            <div class="lyrics-card-foot">
+              <p class="lyrics-disclaimer-compact" id="lyrics-disclaimer-text" title="Live vocal transcription or SongDNA-conditioned lyrics">
+                AI-generated lyrics inspired by acoustic features.
+              </p>
+              <p class="lyrics-disclaimer-ar-compact" id="lyrics-disclaimer-ar" lang="ar" dir="rtl" hidden>
+                كلمات مولّدة مستوحاة من الخصائص الصوتية للمقطع.
+              </p>
+              <div class="lyrics-foot-actions">
+                <span class="lyrics-sync-hint" id="lyrics-sync-hint" hidden></span>
+                <button type="button" class="btn-lyrics-resync" id="generate-lyrics-btn">
+                  <svg class="icon icon-xs" aria-hidden="true"><use href="/icons.svg#icon-replay"></use></svg>
+                  <span id="generate-lyrics-label">Re-sync</span>
+                </button>
+              </div>
+              <span class="sr-only" id="lyrics-meta"></span>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Architectural Matched Tracks Ledger -->
+        <div class="right-bento-stack">
+          <aside class="bento-card matches-card" id="matches-rail" aria-label="Matched tracks">
+            <div class="matches-head">
+              <div class="matches-title-row">
+                <h2 class="section-title">Matched tracks</h2>
+                <span class="count-badge mono" id="matches-count">—</span>
+              </div>
+
+              <div class="matches-controls">
+                <div class="mode-pill-bar" role="radiogroup" aria-label="Retrieval mode" id="mode-selector">
+                  <label class="mode-opt">
+                    <input type="radio" name="retrieval-mode" value="audio" checked>
+                    <span>Audio v1</span>
+                  </label>
+                  <label class="mode-opt" id="mode-fused-option">
+                    <input type="radio" name="retrieval-mode" value="fused">
+                    <span>Audio + Genre</span>
+                  </label>
+                  <label class="mode-opt" id="mode-v2-option" hidden title="Genre-aware (v2 · Supervised)">
+                    <input type="radio" name="retrieval-mode" value="cold_start" aria-label="Genre-aware (v2 · Supervised)">
+                    <span>v2 Supervised</span>
+                  </label>
+                  <label class="mode-opt" id="mode-v3-option" hidden title="Deep Audio Foundation (v3 · MERT-330M)">
+                    <input type="radio" name="retrieval-mode" value="v3_mert" aria-label="Deep Audio Foundation (v3 · MERT-330M)">
+                    <span>v3 MERT</span>
+                  </label>
+                </div>
+
+                <label class="switch-row" id="exclude-artist-row">
+                  <input type="checkbox" id="exclude-artist-toggle" class="switch-input">
+                  <span class="switch-track" aria-hidden="true"></span>
+                  <span class="switch-label">Exclude same artist</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Pinned Previous Track Row when pivoting -->
+            <div class="source-card" id="source-card" hidden>
+              <canvas class="dna-chip dna-chip-sm" id="source-card-chip" width="32" height="32" aria-hidden="true"></canvas>
+              <div class="source-card-info">
+                <span class="source-card-caption">Previous track</span>
+                <span class="source-card-title" id="source-card-title"></span>
+              </div>
+              <button type="button" class="text-link source-back-btn" id="back-to-source-btn">
+                <svg class="icon icon-xs" aria-hidden="true"><use href="/icons.svg#icon-arrow-left"></use></svg>
+                <span>Back</span>
+              </button>
+            </div>
+
+            <div class="matches-body" id="rail-body">
+              <div class="rail-empty" id="rail-empty">
+                <p>Analyze a clip to see nearest tracks.</p>
+              </div>
+
+              <div class="rail-empty" id="rail-no-matches" hidden>
+                <p>No matches under current filters.</p>
+                <button type="button" class="btn-secondary btn-sm" id="clear-filters-btn">Reset filters</button>
+              </div>
+
+              <div class="rail-error" id="rail-error" role="alert" hidden>
+                <p class="error-message" id="rail-error-text"></p>
+                <button type="button" class="btn-secondary btn-sm" id="rail-retry-btn">Retry</button>
+              </div>
+
+              <div class="rail-skeletons" id="rail-skeletons" aria-hidden="true" hidden></div>
+
+              <ol class="matches-list" id="matches-list" aria-label="Matched tracks list"></ol>
+            </div>
+
+            <div class="matches-footer" id="rail-footer" hidden>
+              <button type="button" class="btn-show-more" id="show-more-btn">Show 10 more</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- VIEW 2: CATALOG GALLERY -->
+      <div class="subview-bento subview-catalog" id="view-catalog" aria-label="Catalog picker" hidden>
+        <section class="bento-card subview-head-card">
+          <div class="subview-head-top">
+            <div class="subview-title-group">
+              <div class="subview-title-row">
+                <h2 class="subview-title">Catalog</h2>
+                <span class="count-badge mono" id="catalog-count-badge">—</span>
+              </div>
+              <p class="panel-sub" id="catalog-summary">Offline FMA tracks. Pick any track to inspect its Song DNA.</p>
+            </div>
+            <div class="catalog-filter-input-wrap">
+              <label class="sr-only" for="catalog-filter-input">Filter catalog tracks</label>
+              <svg class="icon search-icon" aria-hidden="true"><use href="/icons.svg#icon-search"></use></svg>
+              <input
+                type="search"
+                id="catalog-filter-input"
+                class="search-input"
+                placeholder="Filter title, artist, or ID"
+              >
+            </div>
+          </div>
+          <div class="genre-filter-row" id="catalog-genre-chips" role="group" aria-label="Filter by genre"></div>
+        </section>
+
+        <section class="bento-card subview-list-card">
+          <ol class="catalog-list" id="catalog-list"></ol>
+        </section>
+      </div>
+
+      <!-- VIEW 3: HISTORY & FAVORITES -->
+      <div class="subview-bento subview-split" id="view-history" aria-label="Session history" hidden>
+        <section class="bento-card subview-list-card">
+          <div class="panel-card-head">
+            <div class="subview-title-group">
+              <div class="subview-title-row">
+                <h2 class="subview-title">History</h2>
+                <span class="count-badge mono" id="history-count-badge">0</span>
+                <div class="history-filter-tabs" role="tablist" aria-label="History filter">
+                  <button type="button" class="stage-tab" id="history-tab-recent" data-history-tab="recent" aria-selected="true">Recent</button>
+                  <button type="button" class="stage-tab" id="history-tab-favorites" data-history-tab="favorites" aria-selected="false">Favorites</button>
+                </div>
+              </div>
+              <p class="panel-sub">Stored locally in this browser (up to 20 recent tracks plus pinned favorites).</p>
+            </div>
+            <button type="button" class="btn-secondary btn-sm" id="clear-history-btn">Clear history</button>
+          </div>
+          <ol class="history-list" id="history-list"></ol>
+        </section>
+
+        <aside class="right-bento-stack subview-side-rail">
+          <section class="bento-card accent-crimson-card">
+            <h3 class="accent-card-title">Private local session</h3>
+            <p class="accent-card-copy">Uploaded clips stay in memory for the current tab and clear automatically when you close it.</p>
+            <div class="accent-stat-row mono">
+              <div class="accent-stat">
+                <span class="accent-stat-val" id="history-stat-count">0</span>
+                <span class="accent-stat-label">Analyzed</span>
+              </div>
+              <div class="accent-stat">
+                <span class="accent-stat-val">20</span>
+                <span class="accent-stat-label">Tab cap</span>
+              </div>
+              <div class="accent-stat">
+                <span class="accent-stat-val">0</span>
+                <span class="accent-stat-label">Saved on disk</span>
+              </div>
+            </div>
+            <button type="button" class="btn-lyrics-capsule" id="history-open-catalog-btn">
+              <span>Browse catalog</span>
+              <svg class="icon icon-badge" aria-hidden="true"><use href="/icons.svg#icon-search"></use></svg>
+            </button>
+          </section>
+
+          <section class="bento-card info-bento-card">
+            <h3 class="about-heading">Keyboard shortcuts</h3>
+            <dl class="mini-shortcuts">
+              <div class="mini-shortcut-row"><dt><kbd class="kbd-inline">U</kbd></dt><dd>Upload a 30s clip</dd></div>
+              <div class="mini-shortcut-row"><dt><kbd class="kbd-inline">/</kbd></dt><dd>Jump to search</dd></div>
+              <div class="mini-shortcut-row"><dt><kbd class="kbd-inline">N</kbd> / <kbd class="kbd-inline">P</kbd></dt><dd>Next or previous match</dd></div>
+              <div class="mini-shortcut-row"><dt><kbd class="kbd-inline">Space</kbd></dt><dd>Play or pause audio</dd></div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+
+      <!-- VIEW 4: LICENSES & PROVENANCE -->
+      <div class="subview-bento subview-licenses" id="view-licenses" aria-label="Licenses and about" hidden>
+        <section class="bento-card subview-list-card">
+          <div class="panel-card-head">
+            <div class="subview-title-group">
+              <div class="subview-title-row">
+                <h2 class="subview-title">Licenses</h2>
+                <span class="count-badge mono" id="licenses-count-badge">0</span>
+              </div>
+              <p class="panel-sub">FMA tracks retain their original Creative Commons attributions.</p>
+            </div>
+          </div>
+
+          <div class="licenses-table-wrap">
+            <table class="radar-table licenses-table">
+              <thead>
+                <tr>
+                  <th scope="col" class="col-role">Role</th>
+                  <th scope="col" class="col-track">Track</th>
+                  <th scope="col" class="col-artist">Artist</th>
+                  <th scope="col" class="mono-col col-license">License</th>
+                </tr>
+              </thead>
+              <tbody id="licenses-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="right-bento-stack subview-side-rail">
+          <section class="bento-card info-bento-card">
+            <h3 class="about-heading">Offline audio retrieval engine</h3>
+            <p class="about-copy">Combines 54 physical acoustic descriptors (MFCCs, chroma, spectral contrast, centroid, rolloff, ZCR, RMS, tempo) with 25-layer 5s-chunked <code class="mono-code">MERT-v1-330M</code> embeddings running locally on <code class="mono-code">127.0.0.1</code>.</p>
+          </section>
+
+          <section class="bento-card info-bento-card">
+            <h3 class="about-heading">FMA-small benchmark (P@10)</h3>
+            <ul class="mode-spec-list benchmark-spec-list">
+              <li>
+                <div class="spec-row-top"><strong>v3 MERT</strong><span class="spec-metric mono">48.9% · 55.4%</span></div>
+                <span class="spec-row-sub">CosFace 256-D head (excluding and including same artist).</span>
+              </li>
+              <li>
+                <div class="spec-row-top"><strong>v2 Supervised</strong><span class="spec-metric mono">39.8%</span></div>
+                <span class="spec-row-sub">Cold-start RBF-SVM genre probabilities plus SongDNA.</span>
+              </li>
+              <li>
+                <div class="spec-row-top"><strong>Audio v1</strong><span class="spec-metric mono">29.0%</span></div>
+                <span class="spec-row-sub">Unsupervised 54-feature Z-scored cosine KNN.</span>
+              </li>
+              <li>
+                <div class="spec-row-top"><strong>Audio + Genre</strong><span class="spec-metric mono">Ref</span></div>
+                <span class="spec-row-sub">Catalog ground-truth genre fusion reference.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="bento-card accent-crimson-card accent-crimson-compact">
+            <h3 class="accent-card-title">Hybrid lyrics and provenance</h3>
+            <p class="accent-card-copy">Corpus: Free Music Archive (FMA-small, ISMIR 2017). Vocals transcribed offline via faster-whisper-small, with automatic SongDNA fallback to Qwen2.5-3B (llama.cpp) evaluated on drelhaj/Tarab.</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Bottom Full-Bleed Architectural Audio Console (Top-Seam Multi-Genre Seekbar + 3-Zone Deck) -->
+    <section class="player-dock" id="player-bar" aria-label="Player">
+      <audio id="audio-el" preload="metadata"></audio>
+
+      <!-- Full-Width Integrated Multi-Genre Progress Horizon -->
+      <div class="player-seam-seekbar">
+        <div
+          class="seekbar"
+          id="seekbar"
+          role="slider"
+          aria-label="Seek"
+          aria-valuemin="0"
+          aria-valuemax="0"
+          aria-valuenow="0"
+          aria-valuetext="No clip loaded"
+          aria-disabled="true"
+          tabindex="-1"
+        >
+          <div class="seekbar-track" id="seekbar-track">
+            <div class="seekbar-unplayed" id="seekbar-unplayed"></div>
+            <div class="seekbar-played" id="seekbar-played"></div>
+            <div class="seekbar-hover-line" id="seekbar-hover-line" aria-hidden="true"></div>
+          </div>
+          <div class="seekbar-thumb" id="seekbar-thumb" aria-hidden="true"></div>
+          <div class="seekbar-tooltip" id="seekbar-tooltip" role="tooltip" hidden>
+            <div class="seek-tip-time mono" id="seek-tip-time">0:00</div>
+            <div class="seek-tip-blend" id="seek-tip-blend"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Column Studio Transport Console -->
+      <div class="player-console-row">
+        <div class="player-now">
+          <div class="player-disc-wrap" aria-hidden="true">
+            <span class="player-disc-ring"></span>
+            <canvas class="dna-chip player-chip" id="player-chip" width="44" height="44" aria-hidden="true"></canvas>
+          </div>
+          <div class="player-meta">
+            <div class="player-title-line">
+              <div class="marquee-viewport player-title-viewport" id="player-title-viewport">
+                <span class="player-title marquee-track" id="player-title">No clip loaded</span>
+              </div>
+              <div class="marquee-viewport player-artist-viewport" id="player-artist-viewport">
+                <span class="player-artist marquee-track" id="player-artist"></span>
+              </div>
+            </div>
+            <span class="player-sub-tag mono" id="player-role-tag">Ready</span>
+          </div>
+          <button
+            type="button"
+            class="dock-circle-btn player-fav-btn"
+            id="fav-btn"
+            aria-label="Favorite track"
+            aria-pressed="false"
+            title="Pin to Favorites"
+            disabled
+          >
+            <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-heart"></use></svg>
+          </button>
+        </div>
+
+        <div class="player-center">
+          <span class="time-label mono" id="time-current">0:00</span>
+
+          <div class="player-transport">
+            <button
+              type="button"
+              class="transport-circle"
+              id="prev-btn"
+              aria-label="Previous match"
+              title="Previous match (P)"
+              disabled
+            >
+              <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-prev"></use></svg>
+            </button>
+
+            <button
+              type="button"
+              class="play-circle"
+              id="play-btn"
+              aria-label="Play"
+              title="Play / Pause (Space or K)"
+              disabled
+            >
+              <svg class="icon" id="play-btn-icon" aria-hidden="true"><use href="/icons.svg#icon-play"></use></svg>
+            </button>
+
+            <button
+              type="button"
+              class="transport-circle"
+              id="next-btn"
+              aria-label="Next match"
+              title="Next match (N)"
+              disabled
+            >
+              <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-next"></use></svg>
+            </button>
+          </div>
+
+          <span class="time-label mono" id="time-duration">0:00</span>
+        </div>
+
+        <div class="player-right">
+          <div class="player-vol-group">
+            <svg class="icon icon-vol-static" aria-hidden="true"><use href="/icons.svg#icon-volume"></use></svg>
+
+            <div
+              class="volume-slider"
+              id="volume-slider"
+              role="slider"
+              aria-label="Volume"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="85"
+              aria-valuetext="85%"
+              tabindex="0"
+            >
+              <div class="volume-track">
+                <div class="volume-fill" id="volume-fill"></div>
+              </div>
+              <div class="volume-knob" id="volume-knob" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <span class="pod-divider" aria-hidden="true"></span>
+
+          <div class="player-actions-group">
+            <button
+              type="button"
+              class="dock-circle-btn"
+              id="mute-btn"
+              aria-label="Mute"
+              aria-pressed="false"
+              title="Toggle mute"
+            >
+              <svg class="icon icon-sm" id="mute-btn-icon" aria-hidden="true"><use href="/icons.svg#icon-volume-mute"></use></svg>
+            </button>
+
+            <button
+              type="button"
+              class="dock-circle-btn"
+              id="autoplay-btn"
+              aria-label="Autoplay similar radio"
+              aria-pressed="true"
+              title="Infinite Similar Radio (auto-plays next match when track ends)"
+            >
+              <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-infinity"></use></svg>
+            </button>
+
+            <button
+              type="button"
+              class="dock-circle-btn"
+              id="loop-btn"
+              aria-label="Loop clip"
+              aria-pressed="false"
+              title="Loop clip"
+            >
+              <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-repeat"></use></svg>
+            </button>
+
+            <button
+              type="button"
+              class="dock-circle-btn"
+              id="shortcuts-btn"
+              aria-label="Keyboard shortcuts"
+              title="Keyboard shortcuts (?)"
+            >
+              <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-help"></use></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Full-window Drag Overlay -->
+  <div class="drag-overlay" id="drag-overlay" hidden>
+    <div class="drag-overlay-box">
+      <p class="overlay-headline">Release to analyze</p>
+      <p class="overlay-sub">MP3, WAV, FLAC or OGG · 5–30 s analyzed · up to 15 MB</p>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Dialog -->
+  <div class="dialog-backdrop" id="shortcuts-dialog" role="dialog" aria-modal="true" aria-labelledby="shortcuts-title" hidden>
+    <div class="dialog-panel">
+      <div class="dialog-head">
+        <h2 class="section-title" id="shortcuts-title">Keyboard shortcuts</h2>
+        <button type="button" class="dock-circle-btn" id="shortcuts-close-btn" aria-label="Close shortcuts dialog">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="/icons.svg#icon-x"></use></svg>
+        </button>
+      </div>
+      <dl class="shortcuts-list">
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">Space</kbd> / <kbd class="kbd-chip">K</kbd></dt><dd>Play or pause active clip</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">J</kbd> / <kbd class="kbd-chip">L</kbd></dt><dd>Seek −5 s / +5 s</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">N</kbd> / <kbd class="kbd-chip">P</kbd></dt><dd>Next or previous matched track</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">F</kbd></dt><dd>Expand or collapse lyrics focus</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">U</kbd></dt><dd>Open 30s clip file picker</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">/</kbd></dt><dd>Focus catalog search</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">?</kbd></dt><dd>Toggle this shortcut sheet</dd></div>
+        <div class="shortcut-row"><dt><kbd class="kbd-chip">Esc</kbd></dt><dd>Close dialog or cancel upload</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <!-- Screen-reader live regions -->
+  <div class="sr-only" id="sr-status" aria-live="polite" aria-atomic="true"></div>
+  <div class="sr-only" id="sr-alert" role="alert" aria-atomic="true"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

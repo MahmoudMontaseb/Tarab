@@ -1,0 +1,328 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "That's nothing about it\nThen you've got to put your own out too\nAnd you've got to get away with it\nYeah, you didn't get by the press\nGod, it's a son of a bitch\nGet me, get me\nJust show me how you get by\nGet out\nGet out",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.04,
+      "text": "That's nothing about it",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.28,
+          "w": "That's"
+        },
+        {
+          "s": 0.28,
+          "e": 0.66,
+          "w": "nothing"
+        },
+        {
+          "s": 0.66,
+          "e": 1.06,
+          "w": "about"
+        },
+        {
+          "s": 1.06,
+          "e": 2.04,
+          "w": "it"
+        }
+      ]
+    },
+    {
+      "start_s": 3.0,
+      "end_s": 4.94,
+      "text": "Then you've got to put your own out too",
+      "words": [
+        {
+          "s": 2.88,
+          "e": 3.22,
+          "w": "Then"
+        },
+        {
+          "s": 3.22,
+          "e": 3.56,
+          "w": "you've"
+        },
+        {
+          "s": 3.56,
+          "e": 3.68,
+          "w": "got"
+        },
+        {
+          "s": 3.68,
+          "e": 3.82,
+          "w": "to"
+        },
+        {
+          "s": 3.82,
+          "e": 3.96,
+          "w": "put"
+        },
+        {
+          "s": 3.96,
+          "e": 4.08,
+          "w": "your"
+        },
+        {
+          "s": 4.08,
+          "e": 4.28,
+          "w": "own"
+        },
+        {
+          "s": 4.28,
+          "e": 4.58,
+          "w": "out"
+        },
+        {
+          "s": 4.58,
+          "e": 4.94,
+          "w": "too"
+        }
+      ]
+    },
+    {
+      "start_s": 4.94,
+      "end_s": 6.74,
+      "text": "And you've got to get away with it",
+      "words": [
+        {
+          "s": 4.94,
+          "e": 5.38,
+          "w": "And"
+        },
+        {
+          "s": 5.38,
+          "e": 5.56,
+          "w": "you've"
+        },
+        {
+          "s": 5.56,
+          "e": 5.72,
+          "w": "got"
+        },
+        {
+          "s": 5.72,
+          "e": 5.88,
+          "w": "to"
+        },
+        {
+          "s": 5.88,
+          "e": 5.98,
+          "w": "get"
+        },
+        {
+          "s": 5.98,
+          "e": 6.32,
+          "w": "away"
+        },
+        {
+          "s": 6.32,
+          "e": 6.46,
+          "w": "with"
+        },
+        {
+          "s": 6.46,
+          "e": 6.74,
+          "w": "it"
+        }
+      ]
+    },
+    {
+      "start_s": 6.74,
+      "end_s": 9.16,
+      "text": "Yeah, you didn't get by the press",
+      "words": [
+        {
+          "s": 6.74,
+          "e": 7.12,
+          "w": "Yeah,"
+        },
+        {
+          "s": 7.5,
+          "e": 7.68,
+          "w": "you"
+        },
+        {
+          "s": 7.68,
+          "e": 7.88,
+          "w": "didn't"
+        },
+        {
+          "s": 7.88,
+          "e": 8.1,
+          "w": "get"
+        },
+        {
+          "s": 8.1,
+          "e": 8.4,
+          "w": "by"
+        },
+        {
+          "s": 8.4,
+          "e": 8.58,
+          "w": "the"
+        },
+        {
+          "s": 8.58,
+          "e": 9.16,
+          "w": "press"
+        }
+      ]
+    },
+    {
+      "start_s": 10.1,
+      "end_s": 13.02,
+      "text": "God, it's a son of a bitch",
+      "words": [
+        {
+          "s": 10.1,
+          "e": 10.78,
+          "w": "God,"
+        },
+        {
+          "s": 11.2,
+          "e": 11.22,
+          "w": "it's"
+        },
+        {
+          "s": 11.22,
+          "e": 11.42,
+          "w": "a"
+        },
+        {
+          "s": 11.42,
+          "e": 11.94,
+          "w": "son"
+        },
+        {
+          "s": 11.94,
+          "e": 12.22,
+          "w": "of"
+        },
+        {
+          "s": 12.22,
+          "e": 12.38,
+          "w": "a"
+        },
+        {
+          "s": 12.38,
+          "e": 13.02,
+          "w": "bitch"
+        }
+      ]
+    },
+    {
+      "start_s": 13.02,
+      "end_s": 15.04,
+      "text": "Get me, get me",
+      "words": [
+        {
+          "s": 13.02,
+          "e": 13.52,
+          "w": "Get"
+        },
+        {
+          "s": 13.52,
+          "e": 13.92,
+          "w": "me,"
+        },
+        {
+          "s": 14.02,
+          "e": 14.4,
+          "w": "get"
+        },
+        {
+          "s": 14.4,
+          "e": 15.04,
+          "w": "me"
+        }
+      ]
+    },
+    {
+      "start_s": 15.04,
+      "end_s": 18.34,
+      "text": "Just show me how you get by",
+      "words": [
+        {
+          "s": 15.04,
+          "e": 15.46,
+          "w": "Just"
+        },
+        {
+          "s": 15.46,
+          "e": 16.02,
+          "w": "show"
+        },
+        {
+          "s": 16.02,
+          "e": 16.34,
+          "w": "me"
+        },
+        {
+          "s": 16.34,
+          "e": 16.84,
+          "w": "how"
+        },
+        {
+          "s": 16.84,
+          "e": 17.22,
+          "w": "you"
+        },
+        {
+          "s": 17.22,
+          "e": 17.54,
+          "w": "get"
+        },
+        {
+          "s": 17.54,
+          "e": 18.34,
+          "w": "by"
+        }
+      ]
+    },
+    {
+      "start_s": 21.02,
+      "end_s": 22.38,
+      "text": "Get out",
+      "words": [
+        {
+          "s": 21.02,
+          "e": 21.7,
+          "w": "Get"
+        },
+        {
+          "s": 21.7,
+          "e": 22.38,
+          "w": "out"
+        }
+      ]
+    },
+    {
+      "start_s": 22.38,
+      "end_s": 28.0,
+      "text": "Get out",
+      "words": [
+        {
+          "s": 22.38,
+          "e": 23.04,
+          "w": "Get"
+        },
+        {
+          "s": 23.04,
+          "e": 28.0,
+          "w": "out"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 23.42,
+  "word_count": 55,
+  "reason": "ok",
+  "latency_seconds": 5.6221,
+  "generated_at_utc": "2026-12-18T14:37:08.006168+00:00"
+}

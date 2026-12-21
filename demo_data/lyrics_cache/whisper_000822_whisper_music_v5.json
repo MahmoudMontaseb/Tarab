@@ -1,0 +1,57 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "I'm keeping track of my freedoms ahead",
+  "synced_lines": [
+    {
+      "start_s": 4.34,
+      "end_s": 8.44,
+      "text": "I'm keeping track of my freedoms ahead",
+      "words": [
+        {
+          "s": 4.34,
+          "e": 5.42,
+          "w": "I'm"
+        },
+        {
+          "s": 5.42,
+          "e": 5.76,
+          "w": "keeping"
+        },
+        {
+          "s": 5.76,
+          "e": 6.5,
+          "w": "track"
+        },
+        {
+          "s": 6.5,
+          "e": 6.78,
+          "w": "of"
+        },
+        {
+          "s": 6.78,
+          "e": 7.12,
+          "w": "my"
+        },
+        {
+          "s": 7.12,
+          "e": 7.66,
+          "w": "freedoms"
+        },
+        {
+          "s": 7.66,
+          "e": 8.44,
+          "w": "ahead"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 4.1,
+  "word_count": 8,
+  "reason": "ok",
+  "latency_seconds": 4.2828,
+  "generated_at_utc": "2026-12-18T14:47:46.364787+00:00"
+}

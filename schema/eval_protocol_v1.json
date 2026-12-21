@@ -1,0 +1,68 @@
+{
+  "protocol_version": "eval_protocol_v1",
+  "frozen_before_test_inspection": true,
+  "schema_version": "songdna_v1",
+  "settings_hash": "2885d4702bf563992df2984b36bc6bae51f4f76f449154e6fb264c7a21e45355",
+  "dataset": "FMA-small (8,000 30s MP3 tracks, 8 genres)",
+  "split_policy": {
+    "source": "Official FMA tracks.csv ('set', 'split') partition (training / validation / test)",
+    "artist_disjoint_assertion": "Require zero artist_id overlap across all pairs of (training, validation, test)",
+    "development_splits": ["training", "validation"],
+    "test_split": "test"
+  },
+  "duplicate_handling": {
+    "identity_key": "audio_sha256",
+    "catalog_policy": "Preserve every distinct track_id in catalog_manifest.json and catalog_features.csv; record all exact-byte duplicate groups.",
+    "cross_split_policy": "Exclude ALL tracks whose audio_sha256 appears in more than one split from evaluation queries and candidate pools.",
+    "within_split_policy": "When an audio_sha256 appears multiple times within the same split, keep only the lowest track_id in evaluation queries and candidate pools."
+  },
+  "preprocessing_policy": {
+    "validation_tuning": "Fit AudioPreprocessor on deduplicated training split only; transform training and validation.",
+    "test_evaluation": "Fit AudioPreprocessor on deduplicated development split (training + validation) only; transform development and test. Zero test artists enter preprocessing."
+  },
+  "retrieval_evaluation": {
+    "k": 10,
+    "metric": "Genre Precision@10 (explicitly labeled as Genre Agreement@10)",
+    "distance": "Exact float64 cosine distance with deterministic (cosine_distance ASC, track_id ASC) tie-breaking",
+    "exclusions": [
+      "query track_id",
+      "all candidates sharing query artist_id",
+      "all cross-split duplicate audio_sha256 recordings and non-canonical within-split duplicates"
+    ],
+    "validation_candidate_pool": "deduplicated (training U validation)",
+    "test_candidate_pool": "deduplicated (training U validation U test)",
+    "sensitivity_test_candidate_pool": "deduplicated (training U validation) only",
+    "models": [
+      "audio_only (54 standardized SongDNA features)",
+      "genre_only (8 one-hot top-genre indicators)",
+      "audio_plus_genre(w) ([audio_scaled, w * genre_onehot])"
+    ],
+    "fusion_weight_grid": [0.25, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0],
+    "fusion_weight_selection_rule": "Select w maximizing mean validation Genre Precision@10; break exact ties in favor of the smallest w to preserve acoustic contribution.",
+    "uncertainty_intervals": {
+      "method": "95% percentile bootstrap CI",
+      "resamples": 10000,
+      "seed": 20261231,
+      "paired_comparisons": [
+        "audio_plus_genre - audio_only",
+        "audio_plus_genre - genre_only",
+        "audio_only - genre_only"
+      ],
+      "artist_clustered_bootstrap": true
+    }
+  },
+  "acoustic_findings": {
+    "feature_space": "54-feature standardized audio-only space transformed by the development-fitted AudioPreprocessor on all deduplicated catalog tracks (with development-only sensitivity check)",
+    "primary_compactness_metric": "Mean cosine distance to each genre's L2-normalized centroid (lower = more compact)",
+    "secondary_compactness_metrics": [
+      "Mean Euclidean distance to each genre's mean vector in standardized 54-D space",
+      "Exact mean pairwise intra-genre cosine distance"
+    ],
+    "hypothesis_tested": "Electronic and Hip-Hop emerge as the two most acoustically compact genres (ranks 1 and 2 of 8)",
+    "popularity_correlations": {
+      "method": "Spearman rank correlation (rho, two-sided p-value, 95% bootstrap CI with B=10000, seed=20261231)",
+      "target": "FMA ('track', 'listens') loaded strictly outside the retrieval path",
+      "features": ["tempo_bpm", "spectral_centroid_mean"]
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "schema_version": "songdna_v1",
+  "feature_count": 54,
+  "settings_hash": "2885d4702bf563992df2984b36bc6bae51f4f76f449154e6fb264c7a21e45355",
+  "settings": {
+    "sample_rate": 22050,
+    "mono": true,
+    "res_type": "soxr_hq",
+    "excerpt_offset_s": 0.0,
+    "excerpt_duration_s": 30.0,
+    "n_fft": 2048,
+    "hop_length": 512,
+    "center": true,
+    "roll_percent": 0.85,
+    "n_mfcc": 13,
+    "n_chroma": 12,
+    "n_contrast_bands": 6,
+    "contrast_fmin_hz": 200.0,
+    "min_duration_s": 5.0,
+    "min_rms_threshold": 1e-05,
+    "std_ddof": 0
+  },
+  "excerpt_rule": "Decode audio starting at 0.0s for up to 30.0s, mix to mono=True, resample to 22050 Hz using soxr_hq, and truncate to at most 661500 samples. Clips shorter than 5.0s are rejected; clips in [5.0s, 30.0s] are accepted with their actual analyzed duration recorded.",
+  "edge_case_policy": {
+    "missing_file": "Reject with reason 'file_not_found' if the audio file does not exist.",
+    "unreadable_file": "Reject with reason 'read_error: <ExceptionType>: <message>' if reading bytes for hashing fails.",
+    "short_audio": "Reject with reason 'audio_too_short: <duration>s < 5.000s' if analyzed_duration_s < 5.0.",
+    "silent_audio": "Reject with reason 'audio_silent: rms=<val> < 1.000e-05' if overall waveform RMS < 1e-05.",
+    "unreadable_audio": "Reject with reason 'decode_error: <ExceptionType>: <message>'; never substitute zeros or precomputed features.",
+    "feature_failure": "Reject with reason 'feature_error: <ExceptionType>: <message>' if acoustic feature computation raises an error.",
+    "non_finite_values": "Reject with reason 'non_finite_audio' or 'non_finite_features' if any waveform sample or feature is NaN/Inf."
+  },
+  "retrieval_tie_rule": "Exact float64 cosine distance d(q, c) = clamp(1 - (q.c)/(||q||*||c||), 0, 2); exclude query_track_id and any explicitly excluded IDs before ranking; sort remaining candidates by (cosine_distance ASC, track_id ASC).",
+  "features": [
+    {
+      "index": 0,
+      "name": "mfcc_00_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 0 (0-indexed)."
+    },
+    {
+      "index": 1,
+      "name": "mfcc_01_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 1 (0-indexed)."
+    },
+    {
+      "index": 2,
+      "name": "mfcc_02_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 2 (0-indexed)."
+    },
+    {
+      "index": 3,
+      "name": "mfcc_03_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 3 (0-indexed)."
+    },
+    {
+      "index": 4,
+      "name": "mfcc_04_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 4 (0-indexed)."
+    },
+    {
+      "index": 5,
+      "name": "mfcc_05_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 5 (0-indexed)."
+    },
+    {
+      "index": 6,
+      "name": "mfcc_06_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 6 (0-indexed)."
+    },
+    {
+      "index": 7,
+      "name": "mfcc_07_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 7 (0-indexed)."
+    },
+    {
+      "index": 8,
+      "name": "mfcc_08_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 8 (0-indexed)."
+    },
+    {
+      "index": 9,
+      "name": "mfcc_09_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 9 (0-indexed)."
+    },
+    {
+      "index": 10,
+      "name": "mfcc_10_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 10 (0-indexed)."
+    },
+    {
+      "index": 11,
+      "name": "mfcc_11_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 11 (0-indexed)."
+    },
+    {
+      "index": 12,
+      "name": "mfcc_12_mean",
+      "group": "mfcc",
+      "statistic": "mean",
+      "unit": "cepstral_coeff",
+      "description": "Mean across frames of MFCC coefficient 12 (0-indexed)."
+    },
+    {
+      "index": 13,
+      "name": "mfcc_00_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 0 (0-indexed)."
+    },
+    {
+      "index": 14,
+      "name": "mfcc_01_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 1 (0-indexed)."
+    },
+    {
+      "index": 15,
+      "name": "mfcc_02_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 2 (0-indexed)."
+    },
+    {
+      "index": 16,
+      "name": "mfcc_03_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 3 (0-indexed)."
+    },
+    {
+      "index": 17,
+      "name": "mfcc_04_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 4 (0-indexed)."
+    },
+    {
+      "index": 18,
+      "name": "mfcc_05_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 5 (0-indexed)."
+    },
+    {
+      "index": 19,
+      "name": "mfcc_06_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 6 (0-indexed)."
+    },
+    {
+      "index": 20,
+      "name": "mfcc_07_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 7 (0-indexed)."
+    },
+    {
+      "index": 21,
+      "name": "mfcc_08_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 8 (0-indexed)."
+    },
+    {
+      "index": 22,
+      "name": "mfcc_09_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 9 (0-indexed)."
+    },
+    {
+      "index": 23,
+      "name": "mfcc_10_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 10 (0-indexed)."
+    },
+    {
+      "index": 24,
+      "name": "mfcc_11_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 11 (0-indexed)."
+    },
+    {
+      "index": 25,
+      "name": "mfcc_12_std",
+      "group": "mfcc",
+      "statistic": "std",
+      "unit": "cepstral_coeff",
+      "description": "Population standard deviation across frames of MFCC coefficient 12 (0-indexed)."
+    },
+    {
+      "index": 26,
+      "name": "chroma_00_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class C (index 0)."
+    },
+    {
+      "index": 27,
+      "name": "chroma_01_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class C# (index 1)."
+    },
+    {
+      "index": 28,
+      "name": "chroma_02_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class D (index 2)."
+    },
+    {
+      "index": 29,
+      "name": "chroma_03_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class D# (index 3)."
+    },
+    {
+      "index": 30,
+      "name": "chroma_04_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class E (index 4)."
+    },
+    {
+      "index": 31,
+      "name": "chroma_05_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class F (index 5)."
+    },
+    {
+      "index": 32,
+      "name": "chroma_06_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class F# (index 6)."
+    },
+    {
+      "index": 33,
+      "name": "chroma_07_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class G (index 7)."
+    },
+    {
+      "index": 34,
+      "name": "chroma_08_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class G# (index 8)."
+    },
+    {
+      "index": 35,
+      "name": "chroma_09_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class A (index 9)."
+    },
+    {
+      "index": 36,
+      "name": "chroma_10_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class A# (index 10)."
+    },
+    {
+      "index": 37,
+      "name": "chroma_11_mean",
+      "group": "chroma",
+      "statistic": "mean",
+      "unit": "normalized_energy",
+      "description": "Mean STFT chroma energy for pitch class B (index 11)."
+    },
+    {
+      "index": 38,
+      "name": "spectral_contrast_00_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 0 (6 octave bands + top band)."
+    },
+    {
+      "index": 39,
+      "name": "spectral_contrast_01_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 1 (6 octave bands + top band)."
+    },
+    {
+      "index": 40,
+      "name": "spectral_contrast_02_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 2 (6 octave bands + top band)."
+    },
+    {
+      "index": 41,
+      "name": "spectral_contrast_03_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 3 (6 octave bands + top band)."
+    },
+    {
+      "index": 42,
+      "name": "spectral_contrast_04_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 4 (6 octave bands + top band)."
+    },
+    {
+      "index": 43,
+      "name": "spectral_contrast_05_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 5 (6 octave bands + top band)."
+    },
+    {
+      "index": 44,
+      "name": "spectral_contrast_06_mean",
+      "group": "spectral_contrast",
+      "statistic": "mean",
+      "unit": "dB",
+      "description": "Mean spectral contrast in frequency subband 6 (6 octave bands + top band)."
+    },
+    {
+      "index": 45,
+      "name": "spectral_centroid_mean",
+      "group": "spectral_centroid",
+      "statistic": "mean",
+      "unit": "Hz",
+      "description": "Mean spectral centroid across frames."
+    },
+    {
+      "index": 46,
+      "name": "spectral_centroid_std",
+      "group": "spectral_centroid",
+      "statistic": "std",
+      "unit": "Hz",
+      "description": "Population standard deviation of spectral centroid across frames."
+    },
+    {
+      "index": 47,
+      "name": "spectral_rolloff_mean",
+      "group": "spectral_rolloff",
+      "statistic": "mean",
+      "unit": "Hz",
+      "description": "Mean spectral rolloff frequency (85% energy threshold by default)."
+    },
+    {
+      "index": 48,
+      "name": "spectral_rolloff_std",
+      "group": "spectral_rolloff",
+      "statistic": "std",
+      "unit": "Hz",
+      "description": "Population standard deviation of spectral rolloff frequency across frames."
+    },
+    {
+      "index": 49,
+      "name": "zcr_mean",
+      "group": "zcr",
+      "statistic": "mean",
+      "unit": "fraction_per_frame",
+      "description": "Mean time-domain zero-crossing rate per frame."
+    },
+    {
+      "index": 50,
+      "name": "zcr_std",
+      "group": "zcr",
+      "statistic": "std",
+      "unit": "fraction_per_frame",
+      "description": "Population standard deviation of time-domain zero-crossing rate across frames."
+    },
+    {
+      "index": 51,
+      "name": "rms_mean",
+      "group": "rms",
+      "statistic": "mean",
+      "unit": "amplitude_rms",
+      "description": "Mean time-domain root-mean-square frame energy (linear full-scale)."
+    },
+    {
+      "index": 52,
+      "name": "rms_std",
+      "group": "rms",
+      "statistic": "std",
+      "unit": "amplitude_rms",
+      "description": "Population standard deviation of time-domain RMS frame energy."
+    },
+    {
+      "index": 53,
+      "name": "tempo_bpm",
+      "group": "tempo",
+      "statistic": "estimate",
+      "unit": "BPM",
+      "description": "Estimated global tempo in beats per minute via librosa beat tracking."
+    }
+  ]
+}

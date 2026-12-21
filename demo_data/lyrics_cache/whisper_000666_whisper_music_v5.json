@@ -1,0 +1,53 @@
+{
+  "schema": "whisper_music_v5",
+  "detector": "v6_multipass",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "[\"Dance of the Sugar Plum Fairy\"]",
+  "synced_lines": [
+    {
+      "start_s": 28.52,
+      "end_s": 29.92,
+      "text": "[\"Dance of the Sugar Plum Fairy\"]",
+      "words": [
+        {
+          "s": 28.52,
+          "e": 29.92,
+          "w": "[\"Dance"
+        },
+        {
+          "s": 29.92,
+          "e": 29.92,
+          "w": "of"
+        },
+        {
+          "s": 29.92,
+          "e": 29.92,
+          "w": "the"
+        },
+        {
+          "s": 29.92,
+          "e": 29.92,
+          "w": "Sugar"
+        },
+        {
+          "s": 29.92,
+          "e": 29.92,
+          "w": "Plum"
+        },
+        {
+          "s": 29.92,
+          "e": 29.92,
+          "w": "Fairy\"]"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 1.4,
+  "word_count": 6,
+  "reason": "ok",
+  "latency_seconds": 4.8141,
+  "generated_at_utc": "2026-12-18T23:41:56.446329+00:00"
+}

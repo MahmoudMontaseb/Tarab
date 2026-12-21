@@ -1,0 +1,55 @@
+{
+  "mode": "synthesized",
+  "cache_key": "6f6fb1099df6135dbed3cc3e560060683691eab936d6398a2e879807d9b48e94",
+  "track_id": 997,
+  "language": "en",
+  "prompt_version": "songdna_acoustic_v3",
+  "grammar_used": false,
+  "songdna_settings_hash": "2885d4702bf563992df2984b36bc6bae51f4f76f449154e6fb264c7a21e45355",
+  "decoding_settings_hash": "9c8478d613fe9d18989ed349b432bf233ab2f3fa45ff295be0731e83d2b821c9",
+  "model_path": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "model_revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+  "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "runtime": {
+    "executable": "llama-cli.exe",
+    "version": "0.6.0-dev",
+    "build": 11539,
+    "commit": "10a60cf30",
+    "compiler": "Clang 20.1.8",
+    "target": "Windows x86_64"
+  },
+  "decoding_settings": {
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "max_new_tokens": 200,
+    "ctx_size": 1024,
+    "threads": 6,
+    "seed": 20261231,
+    "effective_seed": 1347903538
+  },
+  "conditioning": {
+    "tempo_bpm": 143.5546875,
+    "rms_mean": 0.3525378108024597,
+    "rms_std": 0.0158335156738758,
+    "spectral_centroid_mean_hz": 3246.2887887805778,
+    "spectral_rolloff_mean_hz": 6026.155227330447,
+    "zcr_mean": 0.1586600383368808,
+    "chroma_mean": 0.637798860669136,
+    "spectral_contrast_mean_db": 19.184616911342914
+  },
+  "system_prompt": "You are a creative songwriter. Write original song lyrics in English only: 8 to 12 short poetic lines arranged as two short verses and a short chorus. Output only the lyrics in English with no title, no section labels (never write Verse, Chorus, or Bridge), no commentary, and no other languages.",
+  "user_prompt": "Write original English song lyrics (8 to 12 short poetic lines: two short verses and a short chorus) inspired strictly by these measured SongDNA acoustic features: tempo 143.6 BPM, RMS energy mean 0.353 (dynamic std 0.016), spectral brightness centroid 3246 Hz, spectral rolloff 6026 Hz, zero-crossing rate 0.1587, mean chroma harmony 0.638, and mean spectral contrast 19.2 dB. Output only the 8 to 12 English lyric lines with no title, no section labels, and no commentary.",
+  "lyrics_text": "Whispers in the misty air,\nEchoes of a forgotten shore.\nGentle waves against the stone,\nA melody that softly throngs.\n\nIn shadows where light dare not enter,\nSilhouettes dance upon the screen.\nHeartbeats matched to ancient beats,\nMusic weaving through time unseen.",
+  "validation_passed": true,
+  "attempts_count": 1,
+  "attempt_seeds": [
+    1347903538
+  ],
+  "accepted_seed": 1347903538,
+  "rejection_reasons": [],
+  "latency_seconds": 10.9,
+  "accepted_attempt_latency_seconds": 10.9,
+  "generated_at_utc": "2026-12-18T14:50:55.343988+00:00"
+}

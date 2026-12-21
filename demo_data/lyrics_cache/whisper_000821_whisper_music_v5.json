@@ -1,0 +1,209 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "Sir?\nHey\nSir?\nHey, hey, hey, hey, hey, hey, hey, hey!\nI like to keep it simple\nSays what I means without too many tins\nI don't waste words",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 0.9,
+      "text": "Sir?",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.9,
+          "w": "Sir?"
+        }
+      ]
+    },
+    {
+      "start_s": 2.0,
+      "end_s": 3.18,
+      "text": "Hey",
+      "words": [
+        {
+          "s": 2.0,
+          "e": 3.18,
+          "w": "Hey"
+        }
+      ]
+    },
+    {
+      "start_s": 4.0,
+      "end_s": 5.32,
+      "text": "Sir?",
+      "words": [
+        {
+          "s": 4.0,
+          "e": 5.32,
+          "w": "Sir?"
+        }
+      ]
+    },
+    {
+      "start_s": 7.18,
+      "end_s": 12.38,
+      "text": "Hey, hey, hey, hey, hey, hey, hey, hey!",
+      "words": [
+        {
+          "s": 7.18,
+          "e": 7.66,
+          "w": "Hey,"
+        },
+        {
+          "s": 7.7,
+          "e": 8.22,
+          "w": "hey,"
+        },
+        {
+          "s": 8.38,
+          "e": 9.1,
+          "w": "hey,"
+        },
+        {
+          "s": 9.1,
+          "e": 9.68,
+          "w": "hey,"
+        },
+        {
+          "s": 9.68,
+          "e": 10.34,
+          "w": "hey,"
+        },
+        {
+          "s": 10.34,
+          "e": 10.92,
+          "w": "hey,"
+        },
+        {
+          "s": 10.92,
+          "e": 11.36,
+          "w": "hey,"
+        },
+        {
+          "s": 11.36,
+          "e": 12.38,
+          "w": "hey!"
+        }
+      ]
+    },
+    {
+      "start_s": 16.0,
+      "end_s": 19.5,
+      "text": "I like to keep it simple",
+      "words": [
+        {
+          "s": 15.77,
+          "e": 16.36,
+          "w": "I"
+        },
+        {
+          "s": 16.36,
+          "e": 16.82,
+          "w": "like"
+        },
+        {
+          "s": 16.82,
+          "e": 17.38,
+          "w": "to"
+        },
+        {
+          "s": 17.38,
+          "e": 17.94,
+          "w": "keep"
+        },
+        {
+          "s": 17.94,
+          "e": 18.54,
+          "w": "it"
+        },
+        {
+          "s": 18.54,
+          "e": 19.5,
+          "w": "simple"
+        }
+      ]
+    },
+    {
+      "start_s": 19.5,
+      "end_s": 25.08,
+      "text": "Says what I means without too many tins",
+      "words": [
+        {
+          "s": 19.5,
+          "e": 21.34,
+          "w": "Says"
+        },
+        {
+          "s": 21.34,
+          "e": 21.94,
+          "w": "what"
+        },
+        {
+          "s": 21.94,
+          "e": 22.14,
+          "w": "I"
+        },
+        {
+          "s": 22.14,
+          "e": 22.74,
+          "w": "means"
+        },
+        {
+          "s": 22.74,
+          "e": 23.42,
+          "w": "without"
+        },
+        {
+          "s": 23.42,
+          "e": 23.86,
+          "w": "too"
+        },
+        {
+          "s": 23.86,
+          "e": 24.26,
+          "w": "many"
+        },
+        {
+          "s": 24.26,
+          "e": 25.08,
+          "w": "tins"
+        }
+      ]
+    },
+    {
+      "start_s": 25.08,
+      "end_s": 27.3,
+      "text": "I don't waste words",
+      "words": [
+        {
+          "s": 25.08,
+          "e": 25.58,
+          "w": "I"
+        },
+        {
+          "s": 25.58,
+          "e": 26.08,
+          "w": "don't"
+        },
+        {
+          "s": 26.08,
+          "e": 26.58,
+          "w": "waste"
+        },
+        {
+          "s": 26.58,
+          "e": 27.3,
+          "w": "words"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 19.9,
+  "word_count": 30,
+  "reason": "ok",
+  "latency_seconds": 13.4103,
+  "generated_at_utc": "2026-12-18T14:47:42.027166+00:00"
+}

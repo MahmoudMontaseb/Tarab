@@ -1,0 +1,63 @@
+{
+  "schema": "whisper_music_v5",
+  "detector": "v6_multipass",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "I'm not sure if you can hear me.",
+  "synced_lines": [
+    {
+      "start_s": 28.54,
+      "end_s": 29.94,
+      "text": "I'm not sure if you can hear me.",
+      "words": [
+        {
+          "s": 28.54,
+          "e": 29.94,
+          "w": "I'm"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "not"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "sure"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "if"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "you"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "can"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "hear"
+        },
+        {
+          "s": 29.94,
+          "e": 29.94,
+          "w": "me."
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 1.4,
+  "word_count": 9,
+  "reason": "ok",
+  "latency_seconds": 6.4357,
+  "generated_at_utc": "2026-12-19T10:34:05.252206+00:00"
+}

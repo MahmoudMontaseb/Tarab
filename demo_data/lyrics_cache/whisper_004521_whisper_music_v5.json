@@ -1,0 +1,208 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "That's not a bad one, more like a cat\nFrom in the old talk of neighbor names\nFrom in the old talk of neighbor names\nFrom in the old talk of neighbor names",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.7,
+      "text": "That's not a bad one, more like a cat",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.96,
+          "w": "That's"
+        },
+        {
+          "s": 0.96,
+          "e": 1.2,
+          "w": "not"
+        },
+        {
+          "s": 1.2,
+          "e": 1.44,
+          "w": "a"
+        },
+        {
+          "s": 1.44,
+          "e": 1.88,
+          "w": "bad"
+        },
+        {
+          "s": 1.88,
+          "e": 2.18,
+          "w": "one,"
+        },
+        {
+          "s": 2.44,
+          "e": 2.76,
+          "w": "more"
+        },
+        {
+          "s": 2.76,
+          "e": 3.04,
+          "w": "like"
+        },
+        {
+          "s": 3.04,
+          "e": 3.22,
+          "w": "a"
+        },
+        {
+          "s": 3.22,
+          "e": 3.7,
+          "w": "cat"
+        }
+      ]
+    },
+    {
+      "start_s": 3.7,
+      "end_s": 7.4,
+      "text": "From in the old talk of neighbor names",
+      "words": [
+        {
+          "s": 3.7,
+          "e": 4.62,
+          "w": "From"
+        },
+        {
+          "s": 4.62,
+          "e": 4.84,
+          "w": "in"
+        },
+        {
+          "s": 4.84,
+          "e": 5.06,
+          "w": "the"
+        },
+        {
+          "s": 5.06,
+          "e": 5.46,
+          "w": "old"
+        },
+        {
+          "s": 5.46,
+          "e": 5.9,
+          "w": "talk"
+        },
+        {
+          "s": 5.9,
+          "e": 6.26,
+          "w": "of"
+        },
+        {
+          "s": 6.26,
+          "e": 6.54,
+          "w": "neighbor"
+        },
+        {
+          "s": 6.54,
+          "e": 7.4,
+          "w": "names"
+        }
+      ]
+    },
+    {
+      "start_s": 8.0,
+      "end_s": 11.18,
+      "text": "From in the old talk of neighbor names",
+      "words": [
+        {
+          "s": 8.0,
+          "e": 8.4,
+          "w": "From"
+        },
+        {
+          "s": 8.4,
+          "e": 8.6,
+          "w": "in"
+        },
+        {
+          "s": 8.6,
+          "e": 8.82,
+          "w": "the"
+        },
+        {
+          "s": 8.82,
+          "e": 9.24,
+          "w": "old"
+        },
+        {
+          "s": 9.24,
+          "e": 9.54,
+          "w": "talk"
+        },
+        {
+          "s": 9.54,
+          "e": 9.98,
+          "w": "of"
+        },
+        {
+          "s": 9.98,
+          "e": 10.24,
+          "w": "neighbor"
+        },
+        {
+          "s": 10.24,
+          "e": 11.18,
+          "w": "names"
+        }
+      ]
+    },
+    {
+      "start_s": 12.0,
+      "end_s": 15.16,
+      "text": "From in the old talk of neighbor names",
+      "words": [
+        {
+          "s": 11.68,
+          "e": 12.02,
+          "w": "From"
+        },
+        {
+          "s": 12.02,
+          "e": 12.3,
+          "w": "in"
+        },
+        {
+          "s": 12.3,
+          "e": 12.48,
+          "w": "the"
+        },
+        {
+          "s": 12.48,
+          "e": 12.88,
+          "w": "old"
+        },
+        {
+          "s": 12.88,
+          "e": 13.3,
+          "w": "talk"
+        },
+        {
+          "s": 13.3,
+          "e": 13.68,
+          "w": "of"
+        },
+        {
+          "s": 13.68,
+          "e": 13.98,
+          "w": "neighbor"
+        },
+        {
+          "s": 13.98,
+          "e": 15.16,
+          "w": "names"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 13.74,
+  "word_count": 34,
+  "reason": "ok",
+  "latency_seconds": 4.8286,
+  "generated_at_utc": "2026-12-18T15:07:43.649007+00:00"
+}

@@ -1,0 +1,503 @@
+{
+  "protocol": "FMA-small Artist-disjoint split (official, apples-to-apples with eval_protocol_v2)",
+  "seed": 42,
+  "backbone": "m-a-p/MERT-v1-330M",
+  "pooling": "multilayer_5s_mean_std",
+  "num_layers": 25,
+  "embed_dim": 2048,
+  "hidden_dim": 512,
+  "proj_dim": 256,
+  "extraction_stats": {
+    "extracted_tracks": 7992,
+    "skipped_tracks": [],
+    "num_layers": 25,
+    "per_layer_embed_dim": 2048,
+    "chunk_duration_s": 5.0,
+    "max_duration_s": 30.0,
+    "extraction_elapsed_s": 1985.4335851669312
+  },
+  "best_val_config": {
+    "loss_mode": "cosface_only",
+    "temperature": 0.1,
+    "cosface_weight": 1.0,
+    "lr": 0.0005,
+    "dropout": 0.35,
+    "weight_decay": 0.02,
+    "best_epoch": 44,
+    "val_precision_at_10": 0.55025
+  },
+  "validation_sweep": [
+    {
+      "loss_mode": "supcon",
+      "temperature": 0.08,
+      "cosface_weight": 0.0,
+      "lr": 0.0005,
+      "dropout": 0.35,
+      "weight_decay": 0.02,
+      "best_epoch": 38,
+      "val_precision_at_10": 0.5357500000000001
+    },
+    {
+      "loss_mode": "supcon",
+      "temperature": 0.12,
+      "cosface_weight": 0.0,
+      "lr": 0.0005,
+      "dropout": 0.35,
+      "weight_decay": 0.02,
+      "best_epoch": 48,
+      "val_precision_at_10": 0.540125
+    },
+    {
+      "loss_mode": "supcon_cosface",
+      "temperature": 0.1,
+      "cosface_weight": 0.5,
+      "lr": 0.0005,
+      "dropout": 0.35,
+      "weight_decay": 0.02,
+      "best_epoch": 44,
+      "val_precision_at_10": 0.54325
+    },
+    {
+      "loss_mode": "supcon_cosface",
+      "temperature": 0.1,
+      "cosface_weight": 1.0,
+      "lr": 0.0005,
+      "dropout": 0.4,
+      "weight_decay": 0.03,
+      "best_epoch": 36,
+      "val_precision_at_10": 0.5397500000000001
+    },
+    {
+      "loss_mode": "supcon_cosface",
+      "temperature": 0.08,
+      "cosface_weight": 0.5,
+      "lr": 0.001,
+      "dropout": 0.4,
+      "weight_decay": 0.03,
+      "best_epoch": 50,
+      "val_precision_at_10": 0.5475
+    },
+    {
+      "loss_mode": "cosface_only",
+      "temperature": 0.1,
+      "cosface_weight": 1.0,
+      "lr": 0.0005,
+      "dropout": 0.35,
+      "weight_decay": 0.02,
+      "best_epoch": 44,
+      "val_precision_at_10": 0.55025
+    }
+  ],
+  "learned_layer_weights": [
+    0.032137,
+    0.033961,
+    0.037225,
+    0.042335,
+    0.048271,
+    0.049629,
+    0.050374,
+    0.051125,
+    0.051624,
+    0.051078,
+    0.050866,
+    0.049015,
+    0.045472,
+    0.044337,
+    0.042812,
+    0.039067,
+    0.034968,
+    0.031905,
+    0.030559,
+    0.03024,
+    0.030075,
+    0.030357,
+    0.030588,
+    0.030698,
+    0.031282
+  ],
+  "counts": {
+    "total_evaluated_pool": 7992,
+    "training": 6392,
+    "validation": 800,
+    "test_queries": 800
+  },
+  "baselines_from_repo": {
+    "v1_audio_only_p10": 0.289875,
+    "v1_enhanced_audio_only_p10": 0.300375,
+    "v2_supervised_p10": 0.398
+  },
+  "v3_mert_zeroshot_last_layer": {
+    "exclude_same_artist": {
+      "precision_at_10": 0.303125,
+      "map_at_10": 0.20524806547619046,
+      "mrr": 0.47781547619047615,
+      "n_queries": 800,
+      "exclude_same_artist": true,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.23800000000000002,
+          "map_at_10": 0.13920515873015873,
+          "mrr": 0.43286111111111114,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.16600000000000004,
+          "map_at_10": 0.08707142857142858,
+          "mrr": 0.36088095238095247,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.18800000000000006,
+          "map_at_10": 0.10817380952380953,
+          "mrr": 0.3346349206349207,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.528,
+          "map_at_10": 0.4118297619047619,
+          "mrr": 0.661984126984127,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.191,
+          "map_at_10": 0.11606904761904761,
+          "mrr": 0.401031746031746,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.393,
+          "map_at_10": 0.271234126984127,
+          "mrr": 0.5686230158730159,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.20300000000000007,
+          "map_at_10": 0.10114166666666666,
+          "mrr": 0.39828571428571435,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.518,
+          "map_at_10": 0.4072595238095238,
+          "mrr": 0.6642222222222222,
+          "n_queries": 100
+        }
+      }
+    },
+    "include_same_artist": {
+      "precision_at_10": 0.387875,
+      "map_at_10": 0.2933499007936508,
+      "mrr": 0.6363293650793651,
+      "n_queries": 800,
+      "exclude_same_artist": false,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.27599999999999997,
+          "map_at_10": 0.1781849206349206,
+          "mrr": 0.49952777777777774,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.19700000000000004,
+          "map_at_10": 0.11763968253968254,
+          "mrr": 0.4568849206349207,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.3989999999999999,
+          "map_at_10": 0.2848289682539683,
+          "mrr": 0.68675,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.562,
+          "map_at_10": 0.4628805555555556,
+          "mrr": 0.7250793650793651,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.30500000000000005,
+          "map_at_10": 0.20763730158730165,
+          "mrr": 0.5993968253968255,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.512,
+          "map_at_10": 0.416777380952381,
+          "mrr": 0.77825,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.254,
+          "map_at_10": 0.15916626984126986,
+          "mrr": 0.5615238095238095,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.598,
+          "map_at_10": 0.5196841269841269,
+          "mrr": 0.7832222222222223,
+          "n_queries": 100
+        }
+      }
+    }
+  },
+  "v3_mert_zeroshot_multilayer": {
+    "exclude_same_artist": {
+      "precision_at_10": 0.32425,
+      "map_at_10": 0.22452509920634917,
+      "mrr": 0.49847767857142855,
+      "n_queries": 800,
+      "exclude_same_artist": true,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.309,
+          "map_at_10": 0.19475833333333334,
+          "mrr": 0.4774920634920635,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.16099999999999998,
+          "map_at_10": 0.08342341269841269,
+          "mrr": 0.3236428571428571,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.18700000000000003,
+          "map_at_10": 0.11499920634920635,
+          "mrr": 0.3473968253968254,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.5830000000000001,
+          "map_at_10": 0.47295198412698414,
+          "mrr": 0.7332619047619048,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.20700000000000007,
+          "map_at_10": 0.12654285714285712,
+          "mrr": 0.4176150793650794,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.43099999999999994,
+          "map_at_10": 0.3134742063492063,
+          "mrr": 0.6372460317460318,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.21400000000000002,
+          "map_at_10": 0.10315753968253968,
+          "mrr": 0.40559920634920643,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.502,
+          "map_at_10": 0.3868932539682539,
+          "mrr": 0.6455674603174603,
+          "n_queries": 100
+        }
+      }
+    },
+    "include_same_artist": {
+      "precision_at_10": 0.4125,
+      "map_at_10": 0.3148573412698413,
+      "mrr": 0.6371741071428572,
+      "n_queries": 800,
+      "exclude_same_artist": false,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.342,
+          "map_at_10": 0.23146150793650794,
+          "mrr": 0.5529920634920635,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.191,
+          "map_at_10": 0.11277619047619047,
+          "mrr": 0.40653571428571433,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.4389999999999999,
+          "map_at_10": 0.3315166666666667,
+          "mrr": 0.7022460317460317,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.6200000000000001,
+          "map_at_10": 0.517393253968254,
+          "mrr": 0.7679285714285714,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.32299999999999995,
+          "map_at_10": 0.22051825396825392,
+          "mrr": 0.6248134920634921,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.5319999999999999,
+          "map_at_10": 0.4440801587301587,
+          "mrr": 0.777734126984127,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.264,
+          "map_at_10": 0.16019007936507937,
+          "mrr": 0.5160753968253968,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.5890000000000001,
+          "map_at_10": 0.500922619047619,
+          "mrr": 0.7490674603174603,
+          "n_queries": 100
+        }
+      }
+    }
+  },
+  "v3_mert_supervised": {
+    "exclude_same_artist": {
+      "precision_at_10": 0.48924999999999996,
+      "map_at_10": 0.3998892361111111,
+      "mrr": 0.6063204365079364,
+      "n_queries": 800,
+      "exclude_same_artist": true,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.614,
+          "map_at_10": 0.5139218253968255,
+          "mrr": 0.7151507936507936,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.37300000000000005,
+          "map_at_10": 0.27212420634920637,
+          "mrr": 0.5378571428571428,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.28400000000000003,
+          "map_at_10": 0.17501785714285717,
+          "mrr": 0.44495238095238093,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.7979999999999999,
+          "map_at_10": 0.757084523809524,
+          "mrr": 0.8517499999999998,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.30400000000000005,
+          "map_at_10": 0.19632738095238098,
+          "mrr": 0.45034523809523813,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.6890000000000001,
+          "map_at_10": 0.6456424603174602,
+          "mrr": 0.7465277777777779,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.321,
+          "map_at_10": 0.19643452380952375,
+          "mrr": 0.45432936507936517,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.531,
+          "map_at_10": 0.4425611111111112,
+          "mrr": 0.6496507936507936,
+          "n_queries": 100
+        }
+      },
+      "query_bootstrap_95ci": {
+        "mean": 0.48924999999999996,
+        "ci_low": 0.46362499999999995,
+        "ci_high": 0.514378125,
+        "n": 800
+      },
+      "artist_clustered_bootstrap_95ci": {
+        "mean": 0.48924999999999996,
+        "ci_low": 0.40182259108509055,
+        "ci_high": 0.5941013483865398,
+        "n_queries": 800,
+        "n_artists": 202
+      }
+    },
+    "include_same_artist": {
+      "precision_at_10": 0.554125,
+      "map_at_10": 0.46227495039682537,
+      "mrr": 0.7126651785714286,
+      "n_queries": 800,
+      "exclude_same_artist": false,
+      "per_genre": {
+        "Electronic": {
+          "precision_at_10": 0.6530000000000001,
+          "map_at_10": 0.5571444444444444,
+          "mrr": 0.7849007936507936,
+          "n_queries": 100
+        },
+        "Experimental": {
+          "precision_at_10": 0.413,
+          "map_at_10": 0.3118265873015873,
+          "mrr": 0.6141904761904762,
+          "n_queries": 100
+        },
+        "Folk": {
+          "precision_at_10": 0.4960000000000001,
+          "map_at_10": 0.3549757936507937,
+          "mrr": 0.7238730158730158,
+          "n_queries": 100
+        },
+        "Hip-Hop": {
+          "precision_at_10": 0.802,
+          "map_at_10": 0.7654067460317461,
+          "mrr": 0.8567499999999998,
+          "n_queries": 100
+        },
+        "Instrumental": {
+          "precision_at_10": 0.41800000000000004,
+          "map_at_10": 0.2999507936507937,
+          "mrr": 0.6498888888888888,
+          "n_queries": 100
+        },
+        "International": {
+          "precision_at_10": 0.7140000000000001,
+          "map_at_10": 0.6749448412698412,
+          "mrr": 0.8107500000000001,
+          "n_queries": 100
+        },
+        "Pop": {
+          "precision_at_10": 0.366,
+          "map_at_10": 0.2417535714285714,
+          "mrr": 0.5229404761904762,
+          "n_queries": 100
+        },
+        "Rock": {
+          "precision_at_10": 0.5710000000000001,
+          "map_at_10": 0.49219682539682547,
+          "mrr": 0.7380277777777777,
+          "n_queries": 100
+        }
+      },
+      "query_bootstrap_95ci": {
+        "mean": 0.554125,
+        "ci_low": 0.5307468750000001,
+        "ci_high": 0.577625,
+        "n": 800
+      },
+      "artist_clustered_bootstrap_95ci": {
+        "mean": 0.554125,
+        "ci_low": 0.4891810537490222,
+        "ci_high": 0.6310296733450077,
+        "n_queries": 800,
+        "n_artists": 202
+      }
+    }
+  }
+}

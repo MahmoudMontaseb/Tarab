@@ -1,0 +1,13 @@
+{
+  "schema": "whisper_music_v4",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": false,
+  "detected_language": "en",
+  "lyrics_text": "",
+  "vocal_duration_s": 0.0,
+  "word_count": 0,
+  "reason": "no_vad_vocals",
+  "latency_seconds": 50.1746,
+  "generated_at_utc": "2026-12-18T09:41:57.026146+00:00"
+}

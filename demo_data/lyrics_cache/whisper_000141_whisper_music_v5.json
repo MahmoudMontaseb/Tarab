@@ -1,0 +1,269 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "With a rumenang sound\nI reach for you and remember that\nYou're at least a thousand miles from here\nThe big head of steel\nIn all Milwaukee fear\nI never cared for a higher\nShe's not one of the questions she's...",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.94,
+      "text": "With a rumenang sound",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 1.22,
+          "w": "With"
+        },
+        {
+          "s": 1.22,
+          "e": 1.56,
+          "w": "a"
+        },
+        {
+          "s": 1.56,
+          "e": 2.38,
+          "w": "rumenang"
+        },
+        {
+          "s": 2.38,
+          "e": 2.94,
+          "w": "sound"
+        }
+      ]
+    },
+    {
+      "start_s": 4.0,
+      "end_s": 7.12,
+      "text": "I reach for you and remember that",
+      "words": [
+        {
+          "s": 3.85,
+          "e": 4.4,
+          "w": "I"
+        },
+        {
+          "s": 4.4,
+          "e": 4.68,
+          "w": "reach"
+        },
+        {
+          "s": 4.68,
+          "e": 5.02,
+          "w": "for"
+        },
+        {
+          "s": 5.02,
+          "e": 5.44,
+          "w": "you"
+        },
+        {
+          "s": 5.44,
+          "e": 5.92,
+          "w": "and"
+        },
+        {
+          "s": 5.92,
+          "e": 6.58,
+          "w": "remember"
+        },
+        {
+          "s": 6.58,
+          "e": 7.12,
+          "w": "that"
+        }
+      ]
+    },
+    {
+      "start_s": 7.12,
+      "end_s": 10.36,
+      "text": "You're at least a thousand miles from here",
+      "words": [
+        {
+          "s": 7.12,
+          "e": 7.92,
+          "w": "You're"
+        },
+        {
+          "s": 7.92,
+          "e": 8.0,
+          "w": "at"
+        },
+        {
+          "s": 8.0,
+          "e": 8.2,
+          "w": "least"
+        },
+        {
+          "s": 8.2,
+          "e": 8.54,
+          "w": "a"
+        },
+        {
+          "s": 8.54,
+          "e": 8.94,
+          "w": "thousand"
+        },
+        {
+          "s": 8.94,
+          "e": 9.4,
+          "w": "miles"
+        },
+        {
+          "s": 9.4,
+          "e": 9.7,
+          "w": "from"
+        },
+        {
+          "s": 9.7,
+          "e": 10.36,
+          "w": "here"
+        }
+      ]
+    },
+    {
+      "start_s": 11.0,
+      "end_s": 13.58,
+      "text": "The big head of steel",
+      "words": [
+        {
+          "s": 10.95,
+          "e": 11.5,
+          "w": "The"
+        },
+        {
+          "s": 11.5,
+          "e": 11.78,
+          "w": "big"
+        },
+        {
+          "s": 11.78,
+          "e": 12.28,
+          "w": "head"
+        },
+        {
+          "s": 12.28,
+          "e": 13.16,
+          "w": "of"
+        },
+        {
+          "s": 13.16,
+          "e": 13.58,
+          "w": "steel"
+        }
+      ]
+    },
+    {
+      "start_s": 13.58,
+      "end_s": 17.04,
+      "text": "In all Milwaukee fear",
+      "words": [
+        {
+          "s": 13.58,
+          "e": 15.0,
+          "w": "In"
+        },
+        {
+          "s": 15.0,
+          "e": 15.34,
+          "w": "all"
+        },
+        {
+          "s": 15.34,
+          "e": 16.4,
+          "w": "Milwaukee"
+        },
+        {
+          "s": 16.4,
+          "e": 17.04,
+          "w": "fear"
+        }
+      ]
+    },
+    {
+      "start_s": 18.0,
+      "end_s": 22.54,
+      "text": "I never cared for a higher",
+      "words": [
+        {
+          "s": 18.0,
+          "e": 18.78,
+          "w": "I"
+        },
+        {
+          "s": 18.78,
+          "e": 19.36,
+          "w": "never"
+        },
+        {
+          "s": 19.36,
+          "e": 20.22,
+          "w": "cared"
+        },
+        {
+          "s": 20.22,
+          "e": 20.84,
+          "w": "for"
+        },
+        {
+          "s": 20.84,
+          "e": 22.02,
+          "w": "a"
+        },
+        {
+          "s": 22.02,
+          "e": 22.54,
+          "w": "higher"
+        }
+      ]
+    },
+    {
+      "start_s": 24.84,
+      "end_s": 29.82,
+      "text": "She's not one of the questions she's...",
+      "words": [
+        {
+          "s": 24.84,
+          "e": 25.92,
+          "w": "She's"
+        },
+        {
+          "s": 25.92,
+          "e": 26.2,
+          "w": "not"
+        },
+        {
+          "s": 26.2,
+          "e": 27.18,
+          "w": "one"
+        },
+        {
+          "s": 27.18,
+          "e": 27.4,
+          "w": "of"
+        },
+        {
+          "s": 27.4,
+          "e": 27.54,
+          "w": "the"
+        },
+        {
+          "s": 27.54,
+          "e": 28.08,
+          "w": "questions"
+        },
+        {
+          "s": 28.08,
+          "e": 29.82,
+          "w": "she's..."
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 24.86,
+  "word_count": 44,
+  "reason": "ok",
+  "latency_seconds": 8.3065,
+  "generated_at_utc": "2026-12-18T14:33:55.320426+00:00"
+}

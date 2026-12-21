@@ -1,0 +1,246 @@
+{
+  "schema": "whisper_music_v5",
+  "detector": "v6_multipass",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "Tire rope of tight rope you held us so near\nOne day the teen us looked deep to the air\nIt fell like a stone from the trees and the spires\nTeen of me trained by the wires\nShabby!",
+  "synced_lines": [
+    {
+      "start_s": 1.72,
+      "end_s": 8.0,
+      "text": "Tire rope of tight rope you held us so near",
+      "words": [
+        {
+          "s": 1.72,
+          "e": 2.9,
+          "w": "Tire"
+        },
+        {
+          "s": 2.9,
+          "e": 3.92,
+          "w": "rope"
+        },
+        {
+          "s": 3.92,
+          "e": 4.06,
+          "w": "of"
+        },
+        {
+          "s": 4.06,
+          "e": 4.46,
+          "w": "tight"
+        },
+        {
+          "s": 4.46,
+          "e": 5.44,
+          "w": "rope"
+        },
+        {
+          "s": 5.44,
+          "e": 5.78,
+          "w": "you"
+        },
+        {
+          "s": 5.78,
+          "e": 6.2,
+          "w": "held"
+        },
+        {
+          "s": 6.2,
+          "e": 7.28,
+          "w": "us"
+        },
+        {
+          "s": 7.28,
+          "e": 7.5,
+          "w": "so"
+        },
+        {
+          "s": 7.5,
+          "e": 8.0,
+          "w": "near"
+        }
+      ]
+    },
+    {
+      "start_s": 8.62,
+      "end_s": 14.76,
+      "text": "One day the teen us looked deep to the air",
+      "words": [
+        {
+          "s": 8.62,
+          "e": 9.3,
+          "w": "One"
+        },
+        {
+          "s": 9.3,
+          "e": 10.44,
+          "w": "day"
+        },
+        {
+          "s": 10.44,
+          "e": 10.82,
+          "w": "the"
+        },
+        {
+          "s": 10.82,
+          "e": 11.18,
+          "w": "teen"
+        },
+        {
+          "s": 11.18,
+          "e": 12.26,
+          "w": "us"
+        },
+        {
+          "s": 12.26,
+          "e": 12.48,
+          "w": "looked"
+        },
+        {
+          "s": 12.48,
+          "e": 12.92,
+          "w": "deep"
+        },
+        {
+          "s": 12.92,
+          "e": 13.66,
+          "w": "to"
+        },
+        {
+          "s": 13.66,
+          "e": 14.14,
+          "w": "the"
+        },
+        {
+          "s": 14.14,
+          "e": 14.76,
+          "w": "air"
+        }
+      ]
+    },
+    {
+      "start_s": 15.32,
+      "end_s": 21.42,
+      "text": "It fell like a stone from the trees and the spires",
+      "words": [
+        {
+          "s": 14.79,
+          "e": 15.38,
+          "w": "It"
+        },
+        {
+          "s": 15.38,
+          "e": 16.26,
+          "w": "fell"
+        },
+        {
+          "s": 16.26,
+          "e": 17.22,
+          "w": "like"
+        },
+        {
+          "s": 17.22,
+          "e": 17.42,
+          "w": "a"
+        },
+        {
+          "s": 17.42,
+          "e": 17.88,
+          "w": "stone"
+        },
+        {
+          "s": 17.88,
+          "e": 18.62,
+          "w": "from"
+        },
+        {
+          "s": 18.62,
+          "e": 19.18,
+          "w": "the"
+        },
+        {
+          "s": 19.18,
+          "e": 19.56,
+          "w": "trees"
+        },
+        {
+          "s": 19.56,
+          "e": 20.5,
+          "w": "and"
+        },
+        {
+          "s": 20.5,
+          "e": 20.78,
+          "w": "the"
+        },
+        {
+          "s": 20.78,
+          "e": 21.42,
+          "w": "spires"
+        }
+      ]
+    },
+    {
+      "start_s": 22.18,
+      "end_s": 26.76,
+      "text": "Teen of me trained by the wires",
+      "words": [
+        {
+          "s": 22.18,
+          "e": 22.86,
+          "w": "Teen"
+        },
+        {
+          "s": 22.86,
+          "e": 23.96,
+          "w": "of"
+        },
+        {
+          "s": 23.96,
+          "e": 24.06,
+          "w": "me"
+        },
+        {
+          "s": 24.06,
+          "e": 24.56,
+          "w": "trained"
+        },
+        {
+          "s": 24.56,
+          "e": 25.36,
+          "w": "by"
+        },
+        {
+          "s": 25.36,
+          "e": 25.8,
+          "w": "the"
+        },
+        {
+          "s": 25.8,
+          "e": 26.76,
+          "w": "wires"
+        }
+      ]
+    },
+    {
+      "start_s": 28.54,
+      "end_s": 29.94,
+      "text": "Shabby!",
+      "words": [
+        {
+          "s": 28.54,
+          "e": 29.94,
+          "w": "Shabby!"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 24.5,
+  "word_count": 39,
+  "reason": "ok",
+  "latency_seconds": 7.248,
+  "generated_at_utc": "2026-12-18T23:39:24.945046+00:00"
+}

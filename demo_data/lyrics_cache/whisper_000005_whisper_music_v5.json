@@ -1,0 +1,539 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "It got it's go, it goes, it got it's go, I don't know what I'm doing\nJust push it, my cruise like pink Floyd, tracked up a 10, us and them\nYou start with me and they jumpin', you won't even care if the UN says no\nPlay American like I thought he had a weapon on, if H&R blocks I'll shovel the snow all year round\nBrindlin' brothers, clowns and others, word to your mother, I might slice\nVanilla, chai, your best style, surreal life, Andrew Dice Clay\nNew boys take me away",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 6.6,
+      "text": "It got it's go, it goes, it got it's go, I don't know what I'm doing",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.3,
+          "w": "It"
+        },
+        {
+          "s": 0.3,
+          "e": 0.62,
+          "w": "got"
+        },
+        {
+          "s": 0.62,
+          "e": 1.04,
+          "w": "it's"
+        },
+        {
+          "s": 1.04,
+          "e": 1.28,
+          "w": "go,"
+        },
+        {
+          "s": 1.36,
+          "e": 1.66,
+          "w": "it"
+        },
+        {
+          "s": 1.66,
+          "e": 1.9,
+          "w": "goes,"
+        },
+        {
+          "s": 2.36,
+          "e": 2.62,
+          "w": "it"
+        },
+        {
+          "s": 2.62,
+          "e": 2.96,
+          "w": "got"
+        },
+        {
+          "s": 2.96,
+          "e": 3.42,
+          "w": "it's"
+        },
+        {
+          "s": 3.42,
+          "e": 3.68,
+          "w": "go,"
+        },
+        {
+          "s": 3.7,
+          "e": 5.02,
+          "w": "I"
+        },
+        {
+          "s": 5.02,
+          "e": 5.52,
+          "w": "don't"
+        },
+        {
+          "s": 5.52,
+          "e": 5.68,
+          "w": "know"
+        },
+        {
+          "s": 5.68,
+          "e": 6.06,
+          "w": "what"
+        },
+        {
+          "s": 6.06,
+          "e": 6.38,
+          "w": "I'm"
+        },
+        {
+          "s": 6.38,
+          "e": 6.6,
+          "w": "doing"
+        }
+      ]
+    },
+    {
+      "start_s": 6.6,
+      "end_s": 10.98,
+      "text": "Just push it, my cruise like pink Floyd, tracked up a 10, us and them",
+      "words": [
+        {
+          "s": 6.6,
+          "e": 7.44,
+          "w": "Just"
+        },
+        {
+          "s": 7.44,
+          "e": 7.78,
+          "w": "push"
+        },
+        {
+          "s": 7.78,
+          "e": 7.82,
+          "w": "it,"
+        },
+        {
+          "s": 7.84,
+          "e": 8.0,
+          "w": "my"
+        },
+        {
+          "s": 8.0,
+          "e": 8.24,
+          "w": "cruise"
+        },
+        {
+          "s": 8.24,
+          "e": 8.58,
+          "w": "like"
+        },
+        {
+          "s": 8.58,
+          "e": 8.8,
+          "w": "pink"
+        },
+        {
+          "s": 8.8,
+          "e": 9.22,
+          "w": "Floyd,"
+        },
+        {
+          "s": 9.22,
+          "e": 9.6,
+          "w": "tracked"
+        },
+        {
+          "s": 9.6,
+          "e": 9.86,
+          "w": "up"
+        },
+        {
+          "s": 9.86,
+          "e": 10.02,
+          "w": "a"
+        },
+        {
+          "s": 10.02,
+          "e": 10.22,
+          "w": "10,"
+        },
+        {
+          "s": 10.38,
+          "e": 10.52,
+          "w": "us"
+        },
+        {
+          "s": 10.52,
+          "e": 10.78,
+          "w": "and"
+        },
+        {
+          "s": 10.78,
+          "e": 10.98,
+          "w": "them"
+        }
+      ]
+    },
+    {
+      "start_s": 10.98,
+      "end_s": 15.16,
+      "text": "You start with me and they jumpin', you won't even care if the UN says no",
+      "words": [
+        {
+          "s": 10.98,
+          "e": 11.24,
+          "w": "You"
+        },
+        {
+          "s": 11.24,
+          "e": 11.46,
+          "w": "start"
+        },
+        {
+          "s": 11.46,
+          "e": 11.7,
+          "w": "with"
+        },
+        {
+          "s": 11.7,
+          "e": 11.92,
+          "w": "me"
+        },
+        {
+          "s": 11.92,
+          "e": 12.1,
+          "w": "and"
+        },
+        {
+          "s": 12.1,
+          "e": 12.24,
+          "w": "they"
+        },
+        {
+          "s": 12.24,
+          "e": 12.96,
+          "w": "jumpin',"
+        },
+        {
+          "s": 12.96,
+          "e": 13.1,
+          "w": "you"
+        },
+        {
+          "s": 13.1,
+          "e": 13.28,
+          "w": "won't"
+        },
+        {
+          "s": 13.28,
+          "e": 13.48,
+          "w": "even"
+        },
+        {
+          "s": 13.48,
+          "e": 13.86,
+          "w": "care"
+        },
+        {
+          "s": 13.86,
+          "e": 14.04,
+          "w": "if"
+        },
+        {
+          "s": 14.04,
+          "e": 14.16,
+          "w": "the"
+        },
+        {
+          "s": 14.16,
+          "e": 14.46,
+          "w": "UN"
+        },
+        {
+          "s": 14.46,
+          "e": 14.82,
+          "w": "says"
+        },
+        {
+          "s": 14.82,
+          "e": 15.16,
+          "w": "no"
+        }
+      ]
+    },
+    {
+      "start_s": 15.16,
+      "end_s": 20.62,
+      "text": "Play American like I thought he had a weapon on, if H&R blocks I'll shovel the snow all year round",
+      "words": [
+        {
+          "s": 15.16,
+          "e": 15.6,
+          "w": "Play"
+        },
+        {
+          "s": 15.6,
+          "e": 16.0,
+          "w": "American"
+        },
+        {
+          "s": 16.0,
+          "e": 16.42,
+          "w": "like"
+        },
+        {
+          "s": 16.42,
+          "e": 16.6,
+          "w": "I"
+        },
+        {
+          "s": 16.6,
+          "e": 16.74,
+          "w": "thought"
+        },
+        {
+          "s": 16.74,
+          "e": 16.92,
+          "w": "he"
+        },
+        {
+          "s": 16.92,
+          "e": 17.04,
+          "w": "had"
+        },
+        {
+          "s": 17.04,
+          "e": 17.18,
+          "w": "a"
+        },
+        {
+          "s": 17.18,
+          "e": 17.42,
+          "w": "weapon"
+        },
+        {
+          "s": 17.42,
+          "e": 17.7,
+          "w": "on,"
+        },
+        {
+          "s": 17.9,
+          "e": 18.08,
+          "w": "if"
+        },
+        {
+          "s": 18.08,
+          "e": 18.22,
+          "w": "H"
+        },
+        {
+          "s": 18.22,
+          "e": 18.46,
+          "w": "&R"
+        },
+        {
+          "s": 18.46,
+          "e": 18.72,
+          "w": "blocks"
+        },
+        {
+          "s": 18.72,
+          "e": 18.96,
+          "w": "I'll"
+        },
+        {
+          "s": 18.96,
+          "e": 19.18,
+          "w": "shovel"
+        },
+        {
+          "s": 19.18,
+          "e": 19.36,
+          "w": "the"
+        },
+        {
+          "s": 19.36,
+          "e": 19.58,
+          "w": "snow"
+        },
+        {
+          "s": 19.58,
+          "e": 20.06,
+          "w": "all"
+        },
+        {
+          "s": 20.06,
+          "e": 20.28,
+          "w": "year"
+        },
+        {
+          "s": 20.28,
+          "e": 20.62,
+          "w": "round"
+        }
+      ]
+    },
+    {
+      "start_s": 20.62,
+      "end_s": 24.48,
+      "text": "Brindlin' brothers, clowns and others, word to your mother, I might slice",
+      "words": [
+        {
+          "s": 20.62,
+          "e": 21.08,
+          "w": "Brindlin'"
+        },
+        {
+          "s": 21.18,
+          "e": 21.42,
+          "w": "brothers,"
+        },
+        {
+          "s": 21.68,
+          "e": 22.02,
+          "w": "clowns"
+        },
+        {
+          "s": 22.02,
+          "e": 22.14,
+          "w": "and"
+        },
+        {
+          "s": 22.14,
+          "e": 22.38,
+          "w": "others,"
+        },
+        {
+          "s": 22.54,
+          "e": 23.02,
+          "w": "word"
+        },
+        {
+          "s": 23.02,
+          "e": 23.28,
+          "w": "to"
+        },
+        {
+          "s": 23.28,
+          "e": 23.42,
+          "w": "your"
+        },
+        {
+          "s": 23.42,
+          "e": 23.64,
+          "w": "mother,"
+        },
+        {
+          "s": 23.92,
+          "e": 24.04,
+          "w": "I"
+        },
+        {
+          "s": 24.04,
+          "e": 24.2,
+          "w": "might"
+        },
+        {
+          "s": 24.2,
+          "e": 24.48,
+          "w": "slice"
+        }
+      ]
+    },
+    {
+      "start_s": 24.48,
+      "end_s": 28.34,
+      "text": "Vanilla, chai, your best style, surreal life, Andrew Dice Clay",
+      "words": [
+        {
+          "s": 24.48,
+          "e": 25.14,
+          "w": "Vanilla,"
+        },
+        {
+          "s": 25.3,
+          "e": 25.46,
+          "w": "chai,"
+        },
+        {
+          "s": 25.58,
+          "e": 25.7,
+          "w": "your"
+        },
+        {
+          "s": 25.7,
+          "e": 25.92,
+          "w": "best"
+        },
+        {
+          "s": 25.92,
+          "e": 26.24,
+          "w": "style,"
+        },
+        {
+          "s": 26.32,
+          "e": 26.56,
+          "w": "surreal"
+        },
+        {
+          "s": 26.56,
+          "e": 27.08,
+          "w": "life,"
+        },
+        {
+          "s": 27.32,
+          "e": 27.64,
+          "w": "Andrew"
+        },
+        {
+          "s": 27.64,
+          "e": 28.0,
+          "w": "Dice"
+        },
+        {
+          "s": 28.0,
+          "e": 28.34,
+          "w": "Clay"
+        }
+      ]
+    },
+    {
+      "start_s": 28.34,
+      "end_s": 29.76,
+      "text": "New boys take me away",
+      "words": [
+        {
+          "s": 28.34,
+          "e": 28.7,
+          "w": "New"
+        },
+        {
+          "s": 28.7,
+          "e": 29.0,
+          "w": "boys"
+        },
+        {
+          "s": 29.0,
+          "e": 29.28,
+          "w": "take"
+        },
+        {
+          "s": 29.28,
+          "e": 29.5,
+          "w": "me"
+        },
+        {
+          "s": 29.5,
+          "e": 29.76,
+          "w": "away"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 29.76,
+  "word_count": 100,
+  "reason": "ok",
+  "latency_seconds": 8.8715,
+  "generated_at_utc": "2026-12-18T13:40:20.073244+00:00"
+}

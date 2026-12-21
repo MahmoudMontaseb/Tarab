@@ -1,0 +1,271 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "The vampire rest!\nThey're out there, but I believe the government know.\nBut it's got its own vampire committee!\nWhen they're looking into vampires,\nbut they know all about the threat,\nthey're just keeping it quiet.\nYes.\nTake a panic.",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 0.94,
+      "text": "The vampire rest!",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.42,
+          "w": "The"
+        },
+        {
+          "s": 0.42,
+          "e": 0.42,
+          "w": "vampire"
+        },
+        {
+          "s": 0.42,
+          "e": 0.94,
+          "w": "rest!"
+        }
+      ]
+    },
+    {
+      "start_s": 7.5,
+      "end_s": 10.78,
+      "text": "They're out there, but I believe the government know.",
+      "words": [
+        {
+          "s": 7.5,
+          "e": 8.06,
+          "w": "They're"
+        },
+        {
+          "s": 8.06,
+          "e": 8.24,
+          "w": "out"
+        },
+        {
+          "s": 8.24,
+          "e": 8.48,
+          "w": "there,"
+        },
+        {
+          "s": 9.36,
+          "e": 9.72,
+          "w": "but"
+        },
+        {
+          "s": 9.72,
+          "e": 9.82,
+          "w": "I"
+        },
+        {
+          "s": 9.82,
+          "e": 10.0,
+          "w": "believe"
+        },
+        {
+          "s": 10.0,
+          "e": 10.18,
+          "w": "the"
+        },
+        {
+          "s": 10.18,
+          "e": 10.38,
+          "w": "government"
+        },
+        {
+          "s": 10.38,
+          "e": 10.78,
+          "w": "know."
+        }
+      ]
+    },
+    {
+      "start_s": 11.36,
+      "end_s": 13.26,
+      "text": "But it's got its own vampire committee!",
+      "words": [
+        {
+          "s": 11.36,
+          "e": 11.74,
+          "w": "But"
+        },
+        {
+          "s": 11.74,
+          "e": 11.88,
+          "w": "it's"
+        },
+        {
+          "s": 11.88,
+          "e": 12.0,
+          "w": "got"
+        },
+        {
+          "s": 12.0,
+          "e": 12.14,
+          "w": "its"
+        },
+        {
+          "s": 12.14,
+          "e": 12.3,
+          "w": "own"
+        },
+        {
+          "s": 12.3,
+          "e": 12.7,
+          "w": "vampire"
+        },
+        {
+          "s": 12.7,
+          "e": 13.26,
+          "w": "committee!"
+        }
+      ]
+    },
+    {
+      "start_s": 14.88,
+      "end_s": 16.5,
+      "text": "When they're looking into vampires,",
+      "words": [
+        {
+          "s": 14.88,
+          "e": 15.26,
+          "w": "When"
+        },
+        {
+          "s": 15.26,
+          "e": 15.42,
+          "w": "they're"
+        },
+        {
+          "s": 15.42,
+          "e": 15.6,
+          "w": "looking"
+        },
+        {
+          "s": 15.6,
+          "e": 15.9,
+          "w": "into"
+        },
+        {
+          "s": 15.9,
+          "e": 16.5,
+          "w": "vampires,"
+        }
+      ]
+    },
+    {
+      "start_s": 18.18,
+      "end_s": 19.76,
+      "text": "but they know all about the threat,",
+      "words": [
+        {
+          "s": 18.18,
+          "e": 18.62,
+          "w": "but"
+        },
+        {
+          "s": 18.62,
+          "e": 18.76,
+          "w": "they"
+        },
+        {
+          "s": 18.76,
+          "e": 18.98,
+          "w": "know"
+        },
+        {
+          "s": 18.98,
+          "e": 19.14,
+          "w": "all"
+        },
+        {
+          "s": 19.14,
+          "e": 19.3,
+          "w": "about"
+        },
+        {
+          "s": 19.3,
+          "e": 19.5,
+          "w": "the"
+        },
+        {
+          "s": 19.5,
+          "e": 19.76,
+          "w": "threat,"
+        }
+      ]
+    },
+    {
+      "start_s": 21.64,
+      "end_s": 23.26,
+      "text": "they're just keeping it quiet.",
+      "words": [
+        {
+          "s": 21.64,
+          "e": 22.2,
+          "w": "they're"
+        },
+        {
+          "s": 22.2,
+          "e": 22.38,
+          "w": "just"
+        },
+        {
+          "s": 22.38,
+          "e": 22.6,
+          "w": "keeping"
+        },
+        {
+          "s": 22.6,
+          "e": 22.8,
+          "w": "it"
+        },
+        {
+          "s": 22.8,
+          "e": 23.26,
+          "w": "quiet."
+        }
+      ]
+    },
+    {
+      "start_s": 23.26,
+      "end_s": 24.5,
+      "text": "Yes.",
+      "words": [
+        {
+          "s": 23.26,
+          "e": 24.5,
+          "w": "Yes."
+        }
+      ]
+    },
+    {
+      "start_s": 27.66,
+      "end_s": 29.0,
+      "text": "Take a panic.",
+      "words": [
+        {
+          "s": 27.66,
+          "e": 28.56,
+          "w": "Take"
+        },
+        {
+          "s": 28.56,
+          "e": 28.68,
+          "w": "a"
+        },
+        {
+          "s": 28.68,
+          "e": 29.0,
+          "w": "panic."
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 13.52,
+  "word_count": 44,
+  "reason": "ok",
+  "latency_seconds": 9.7614,
+  "generated_at_utc": "2026-12-18T14:37:17.822104+00:00"
+}

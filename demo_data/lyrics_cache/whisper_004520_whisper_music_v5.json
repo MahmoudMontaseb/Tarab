@@ -1,0 +1,114 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "I'm in the desert, I saw the stars clear\nYou feel the walls are filled with you",
+  "synced_lines": [
+    {
+      "start_s": 9.1,
+      "end_s": 12.58,
+      "text": "I'm in the desert, I saw the stars clear",
+      "words": [
+        {
+          "s": 9.1,
+          "e": 10.04,
+          "w": "I'm"
+        },
+        {
+          "s": 10.04,
+          "e": 10.04,
+          "w": "in"
+        },
+        {
+          "s": 10.04,
+          "e": 10.2,
+          "w": "the"
+        },
+        {
+          "s": 10.2,
+          "e": 10.64,
+          "w": "desert,"
+        },
+        {
+          "s": 10.86,
+          "e": 11.42,
+          "w": "I"
+        },
+        {
+          "s": 11.42,
+          "e": 11.42,
+          "w": "saw"
+        },
+        {
+          "s": 11.42,
+          "e": 11.66,
+          "w": "the"
+        },
+        {
+          "s": 11.66,
+          "e": 11.84,
+          "w": "stars"
+        },
+        {
+          "s": 11.84,
+          "e": 12.58,
+          "w": "clear"
+        }
+      ]
+    },
+    {
+      "start_s": 15.64,
+      "end_s": 20.84,
+      "text": "You feel the walls are filled with you",
+      "words": [
+        {
+          "s": 15.64,
+          "e": 16.58,
+          "w": "You"
+        },
+        {
+          "s": 16.58,
+          "e": 17.52,
+          "w": "feel"
+        },
+        {
+          "s": 17.52,
+          "e": 17.68,
+          "w": "the"
+        },
+        {
+          "s": 17.68,
+          "e": 18.04,
+          "w": "walls"
+        },
+        {
+          "s": 18.04,
+          "e": 19.3,
+          "w": "are"
+        },
+        {
+          "s": 19.3,
+          "e": 19.7,
+          "w": "filled"
+        },
+        {
+          "s": 19.7,
+          "e": 20.34,
+          "w": "with"
+        },
+        {
+          "s": 20.34,
+          "e": 20.84,
+          "w": "you"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 8.68,
+  "word_count": 18,
+  "reason": "ok",
+  "latency_seconds": 42.1931,
+  "generated_at_utc": "2026-12-18T16:25:45.956534+00:00"
+}

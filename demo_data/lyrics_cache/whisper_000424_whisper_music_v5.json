@@ -1,0 +1,108 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "I don't eat head.\nI eat head.\nI eat head.\nI eat head.",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.22,
+      "text": "I don't eat head.",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.56,
+          "w": "I"
+        },
+        {
+          "s": 0.56,
+          "e": 0.8,
+          "w": "don't"
+        },
+        {
+          "s": 0.8,
+          "e": 0.96,
+          "w": "eat"
+        },
+        {
+          "s": 1.68,
+          "e": 2.22,
+          "w": "head."
+        }
+      ]
+    },
+    {
+      "start_s": 2.44,
+      "end_s": 6.23,
+      "text": "I eat head.",
+      "words": [
+        {
+          "s": 2.44,
+          "e": 2.44,
+          "w": "I"
+        },
+        {
+          "s": 2.44,
+          "e": 2.96,
+          "w": "eat"
+        },
+        {
+          "s": 5.63,
+          "e": 6.23,
+          "w": "head."
+        }
+      ]
+    },
+    {
+      "start_s": 6.45,
+      "end_s": 10.21,
+      "text": "I eat head.",
+      "words": [
+        {
+          "s": 6.45,
+          "e": 6.45,
+          "w": "I"
+        },
+        {
+          "s": 6.45,
+          "e": 6.85,
+          "w": "eat"
+        },
+        {
+          "s": 9.75,
+          "e": 10.21,
+          "w": "head."
+        }
+      ]
+    },
+    {
+      "start_s": 10.45,
+      "end_s": 14.14,
+      "text": "I eat head.",
+      "words": [
+        {
+          "s": 10.45,
+          "e": 10.45,
+          "w": "I"
+        },
+        {
+          "s": 10.45,
+          "e": 10.81,
+          "w": "eat"
+        },
+        {
+          "s": 13.74,
+          "e": 14.14,
+          "w": "head."
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 13.46,
+  "word_count": 14,
+  "reason": "ok",
+  "latency_seconds": 25.0039,
+  "generated_at_utc": "2026-12-18T14:37:42.880151+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "translated",
+  "schema_version": "songdna_v1",
+  "prompt_version": "lyric_translation_v3",
+  "cache_key": "3b950f3a7b00569458601947b052e69719974d29bd0c59846823267eaca65b9b",
+  "track_id": 20361,
+  "language": "ar",
+  "source_language": "en",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "lyrics_text": "يا حبّ لي عندما تكون وحدك",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 5.28,
+      "text": "يا حبّ لي عندما تكون وحدك",
+      "words": []
+    }
+  ],
+  "latency_seconds": 0.3494,
+  "generated_at_utc": "2026-12-19T11:29:10.583880+00:00"
+}

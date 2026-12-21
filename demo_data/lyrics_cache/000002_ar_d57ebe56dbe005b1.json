@@ -1,0 +1,64 @@
+{
+  "mode": "synthesized",
+  "cache_key": "d57ebe56dbe005b1c4d2ae05e0c9bf6a307cdbd684dfb2b703d47be9e75378df",
+  "track_id": 2,
+  "language": "ar",
+  "prompt_version": "songdna_acoustic_v3",
+  "grammar_used": true,
+  "songdna_settings_hash": "2885d4702bf563992df2984b36bc6bae51f4f76f449154e6fb264c7a21e45355",
+  "decoding_settings_hash": "9c8478d613fe9d18989ed349b432bf233ab2f3fa45ff295be0731e83d2b821c9",
+  "model_path": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "model_revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+  "model_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "runtime": {
+    "executable": "llama-cli.exe",
+    "version": "0.6.0-dev",
+    "build": 11539,
+    "commit": "10a60cf30",
+    "compiler": "Clang 20.1.8",
+    "target": "Windows x86_64"
+  },
+  "decoding_settings": {
+    "temperature": 0.75,
+    "top_p": 0.9,
+    "repetition_penalty": 1.12,
+    "max_new_tokens": 200,
+    "ctx_size": 1024,
+    "threads": 6,
+    "seed": 20261231,
+    "effective_seed": 179362471
+  },
+  "conditioning": {
+    "tempo_bpm": 161.4990234375,
+    "rms_mean": 0.1452150791883468,
+    "rms_std": 0.0789426192641258,
+    "spectral_centroid_mean_hz": 3056.587897381012,
+    "spectral_rolloff_mean_hz": 6253.7692589320295,
+    "zcr_mean": 0.1644055449990317,
+    "chroma_mean": 0.3970025268693765,
+    "spectral_contrast_mean_db": 21.316772103515436
+  },
+  "system_prompt": "أنت شاعر غنائي مبدع. اكتب كلمات أغنية أصلية باللغة العربية فقط: من 8 إلى 12 سطراً شعرياً قصيراً مرتبة في مقطعين قصيرين ولازمة قصيرة. أخرج كلمات الأغنية العربية فقط بدون عنوان وبدون عناوين مقاطع (لا تكتب المقطع أو اللازمة أو الكورس) وبدون شرح أو مقدمات وبدون أي لغات أو حروف غير عربية.",
+  "user_prompt": "اكتب كلمات أغنية عربية أصلية (من 8 إلى 12 سطراً شعرياً قصيراً: مقطعان قصيران ولازمة قصيرة) مستوحاة حصراً من هذه الخصائص الصوتية المقاسة: سرعة الإيقاع 161.5 نبضة/دقيقة، متوسط شدة الطاقة الصوتية 0.145 (تباين ديناميكي 0.079)، سطوع الطيف 3057 هرتز، تردد التلاشي الطيفي 6254 هرتز، معدل العبور الصفري 0.1644، متوسط التناغم النغمي 0.397، ومتوسط التباين الطيفي 21.3 ديسيبل. أخرج من 8 إلى 12 سطراً شعرياً بالعربية فقط بدون عنوان وبدون عناوين مقاطع وبدون أي تعليق.",
+  "lyrics_text": "في عتمة الليل هامسات،  \nوتتلاشى في الرياح رفراف.\nصمت الأغواط ينادي،  \nأيامي ما زالت بينك ترقص.\n\nحروف الحب تخاطفني،  \nوما أدرى هل هي لله أو للرحيم.\nفي كل حرف من حروف القلب،  \nمداخن من نار لا تنطفئ.",
+  "validation_passed": true,
+  "attempts_count": 2,
+  "attempt_seeds": [
+    1184301733,
+    179362471
+  ],
+  "accepted_seed": 179362471,
+  "rejection_reasons": [
+    {
+      "attempt": 1,
+      "seed": 1184301733,
+      "reasons": [
+        "line_count_out_of_range:6 (expected 8..12)"
+      ]
+    }
+  ],
+  "latency_seconds": 58.1266,
+  "accepted_attempt_latency_seconds": 24.2506,
+  "generated_at_utc": "2026-12-18T15:03:19.655296+00:00"
+}

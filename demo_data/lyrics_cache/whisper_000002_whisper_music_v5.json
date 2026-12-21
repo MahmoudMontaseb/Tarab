@@ -1,0 +1,547 @@
+{
+  "schema": "whisper_music_v5",
+  "detector": "v6_multipass",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "en",
+  "lyrics_text": "Welcome to McRubb you like to drive\nWe got a special still plus an\nI P still that comes with a coat banana clip\nblows fill up Broadway and Paul place\nthe scope move it around so you spit\nlike me fine wine refinery all\neverywhere like green giant beans\nthat's number one wrap it up to go\npop toes keep the flame on low\nwith pop balls got me rolling dope\nwith five stars like the chef on cream\ncool wicks hit big mac machines\nTips for",
+  "synced_lines": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.52,
+      "text": "Welcome to McRubb you like to drive",
+      "words": [
+        {
+          "s": 0.0,
+          "e": 0.5,
+          "w": "Welcome"
+        },
+        {
+          "s": 0.5,
+          "e": 0.94,
+          "w": "to"
+        },
+        {
+          "s": 0.94,
+          "e": 1.54,
+          "w": "McRubb"
+        },
+        {
+          "s": 1.54,
+          "e": 1.72,
+          "w": "you"
+        },
+        {
+          "s": 1.72,
+          "e": 2.06,
+          "w": "like"
+        },
+        {
+          "s": 2.06,
+          "e": 2.22,
+          "w": "to"
+        },
+        {
+          "s": 2.22,
+          "e": 2.52,
+          "w": "drive"
+        }
+      ]
+    },
+    {
+      "start_s": 2.52,
+      "end_s": 5.56,
+      "text": "We got a special still plus an",
+      "words": [
+        {
+          "s": 2.52,
+          "e": 3.28,
+          "w": "We"
+        },
+        {
+          "s": 3.28,
+          "e": 3.86,
+          "w": "got"
+        },
+        {
+          "s": 3.86,
+          "e": 3.98,
+          "w": "a"
+        },
+        {
+          "s": 3.98,
+          "e": 4.32,
+          "w": "special"
+        },
+        {
+          "s": 4.32,
+          "e": 4.86,
+          "w": "still"
+        },
+        {
+          "s": 4.86,
+          "e": 5.38,
+          "w": "plus"
+        },
+        {
+          "s": 5.38,
+          "e": 5.56,
+          "w": "an"
+        }
+      ]
+    },
+    {
+      "start_s": 5.56,
+      "end_s": 8.12,
+      "text": "I P still that comes with a coat banana clip",
+      "words": [
+        {
+          "s": 5.56,
+          "e": 5.74,
+          "w": "I"
+        },
+        {
+          "s": 5.74,
+          "e": 5.9,
+          "w": "P"
+        },
+        {
+          "s": 5.9,
+          "e": 6.22,
+          "w": "still"
+        },
+        {
+          "s": 6.22,
+          "e": 6.6,
+          "w": "that"
+        },
+        {
+          "s": 6.6,
+          "e": 6.82,
+          "w": "comes"
+        },
+        {
+          "s": 6.82,
+          "e": 6.98,
+          "w": "with"
+        },
+        {
+          "s": 6.98,
+          "e": 7.12,
+          "w": "a"
+        },
+        {
+          "s": 7.12,
+          "e": 7.34,
+          "w": "coat"
+        },
+        {
+          "s": 7.34,
+          "e": 7.82,
+          "w": "banana"
+        },
+        {
+          "s": 7.82,
+          "e": 8.12,
+          "w": "clip"
+        }
+      ]
+    },
+    {
+      "start_s": 8.12,
+      "end_s": 10.82,
+      "text": "blows fill up Broadway and Paul place",
+      "words": [
+        {
+          "s": 8.12,
+          "e": 8.44,
+          "w": "blows"
+        },
+        {
+          "s": 8.44,
+          "e": 8.98,
+          "w": "fill"
+        },
+        {
+          "s": 8.98,
+          "e": 9.24,
+          "w": "up"
+        },
+        {
+          "s": 9.24,
+          "e": 9.98,
+          "w": "Broadway"
+        },
+        {
+          "s": 9.98,
+          "e": 10.16,
+          "w": "and"
+        },
+        {
+          "s": 10.16,
+          "e": 10.4,
+          "w": "Paul"
+        },
+        {
+          "s": 10.4,
+          "e": 10.82,
+          "w": "place"
+        }
+      ]
+    },
+    {
+      "start_s": 10.82,
+      "end_s": 13.24,
+      "text": "the scope move it around so you spit",
+      "words": [
+        {
+          "s": 10.82,
+          "e": 11.1,
+          "w": "the"
+        },
+        {
+          "s": 11.1,
+          "e": 11.32,
+          "w": "scope"
+        },
+        {
+          "s": 11.32,
+          "e": 11.88,
+          "w": "move"
+        },
+        {
+          "s": 11.88,
+          "e": 12.0,
+          "w": "it"
+        },
+        {
+          "s": 12.0,
+          "e": 12.44,
+          "w": "around"
+        },
+        {
+          "s": 12.44,
+          "e": 12.86,
+          "w": "so"
+        },
+        {
+          "s": 12.86,
+          "e": 12.98,
+          "w": "you"
+        },
+        {
+          "s": 12.98,
+          "e": 13.24,
+          "w": "spit"
+        }
+      ]
+    },
+    {
+      "start_s": 13.24,
+      "end_s": 15.78,
+      "text": "like me fine wine refinery all",
+      "words": [
+        {
+          "s": 13.24,
+          "e": 13.52,
+          "w": "like"
+        },
+        {
+          "s": 13.52,
+          "e": 13.9,
+          "w": "me"
+        },
+        {
+          "s": 13.9,
+          "e": 14.4,
+          "w": "fine"
+        },
+        {
+          "s": 14.4,
+          "e": 14.68,
+          "w": "wine"
+        },
+        {
+          "s": 14.68,
+          "e": 15.22,
+          "w": "refinery"
+        },
+        {
+          "s": 15.22,
+          "e": 15.78,
+          "w": "all"
+        }
+      ]
+    },
+    {
+      "start_s": 15.78,
+      "end_s": 17.76,
+      "text": "everywhere like green giant beans",
+      "words": [
+        {
+          "s": 15.78,
+          "e": 16.18,
+          "w": "everywhere"
+        },
+        {
+          "s": 16.18,
+          "e": 16.76,
+          "w": "like"
+        },
+        {
+          "s": 16.76,
+          "e": 17.0,
+          "w": "green"
+        },
+        {
+          "s": 17.0,
+          "e": 17.36,
+          "w": "giant"
+        },
+        {
+          "s": 17.36,
+          "e": 17.76,
+          "w": "beans"
+        }
+      ]
+    },
+    {
+      "start_s": 17.76,
+      "end_s": 20.02,
+      "text": "that's number one wrap it up to go",
+      "words": [
+        {
+          "s": 17.76,
+          "e": 18.2,
+          "w": "that's"
+        },
+        {
+          "s": 18.2,
+          "e": 18.42,
+          "w": "number"
+        },
+        {
+          "s": 18.42,
+          "e": 18.76,
+          "w": "one"
+        },
+        {
+          "s": 18.76,
+          "e": 19.1,
+          "w": "wrap"
+        },
+        {
+          "s": 19.1,
+          "e": 19.32,
+          "w": "it"
+        },
+        {
+          "s": 19.32,
+          "e": 19.52,
+          "w": "up"
+        },
+        {
+          "s": 19.52,
+          "e": 19.7,
+          "w": "to"
+        },
+        {
+          "s": 19.7,
+          "e": 20.02,
+          "w": "go"
+        }
+      ]
+    },
+    {
+      "start_s": 20.02,
+      "end_s": 22.22,
+      "text": "pop toes keep the flame on low",
+      "words": [
+        {
+          "s": 20.02,
+          "e": 20.58,
+          "w": "pop"
+        },
+        {
+          "s": 20.58,
+          "e": 20.92,
+          "w": "toes"
+        },
+        {
+          "s": 20.92,
+          "e": 21.16,
+          "w": "keep"
+        },
+        {
+          "s": 21.16,
+          "e": 21.34,
+          "w": "the"
+        },
+        {
+          "s": 21.34,
+          "e": 21.62,
+          "w": "flame"
+        },
+        {
+          "s": 21.62,
+          "e": 21.9,
+          "w": "on"
+        },
+        {
+          "s": 21.9,
+          "e": 22.22,
+          "w": "low"
+        }
+      ]
+    },
+    {
+      "start_s": 22.22,
+      "end_s": 24.3,
+      "text": "with pop balls got me rolling dope",
+      "words": [
+        {
+          "s": 22.22,
+          "e": 22.44,
+          "w": "with"
+        },
+        {
+          "s": 22.44,
+          "e": 22.72,
+          "w": "pop"
+        },
+        {
+          "s": 22.72,
+          "e": 23.08,
+          "w": "balls"
+        },
+        {
+          "s": 23.08,
+          "e": 23.38,
+          "w": "got"
+        },
+        {
+          "s": 23.38,
+          "e": 23.56,
+          "w": "me"
+        },
+        {
+          "s": 23.56,
+          "e": 23.94,
+          "w": "rolling"
+        },
+        {
+          "s": 23.94,
+          "e": 24.3,
+          "w": "dope"
+        }
+      ]
+    },
+    {
+      "start_s": 24.3,
+      "end_s": 26.48,
+      "text": "with five stars like the chef on cream",
+      "words": [
+        {
+          "s": 24.3,
+          "e": 24.66,
+          "w": "with"
+        },
+        {
+          "s": 24.66,
+          "e": 24.92,
+          "w": "five"
+        },
+        {
+          "s": 24.92,
+          "e": 25.22,
+          "w": "stars"
+        },
+        {
+          "s": 25.22,
+          "e": 25.58,
+          "w": "like"
+        },
+        {
+          "s": 25.58,
+          "e": 25.72,
+          "w": "the"
+        },
+        {
+          "s": 25.72,
+          "e": 25.9,
+          "w": "chef"
+        },
+        {
+          "s": 25.9,
+          "e": 26.2,
+          "w": "on"
+        },
+        {
+          "s": 26.2,
+          "e": 26.48,
+          "w": "cream"
+        }
+      ]
+    },
+    {
+      "start_s": 26.48,
+      "end_s": 28.9,
+      "text": "cool wicks hit big mac machines",
+      "words": [
+        {
+          "s": 26.48,
+          "e": 27.08,
+          "w": "cool"
+        },
+        {
+          "s": 27.08,
+          "e": 27.42,
+          "w": "wicks"
+        },
+        {
+          "s": 27.42,
+          "e": 27.8,
+          "w": "hit"
+        },
+        {
+          "s": 27.8,
+          "e": 28.08,
+          "w": "big"
+        },
+        {
+          "s": 28.08,
+          "e": 28.32,
+          "w": "mac"
+        },
+        {
+          "s": 28.32,
+          "e": 28.9,
+          "w": "machines"
+        }
+      ]
+    },
+    {
+      "start_s": 28.9,
+      "end_s": 29.86,
+      "text": "Tips for",
+      "words": [
+        {
+          "s": 28.9,
+          "e": 29.56,
+          "w": "Tips"
+        },
+        {
+          "s": 29.56,
+          "e": 29.8,
+          "w": "for"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 29.86,
+  "word_count": 89,
+  "reason": "ok",
+  "latency_seconds": 9.0109,
+  "generated_at_utc": "2026-12-18T23:49:32.079596+00:00"
+}

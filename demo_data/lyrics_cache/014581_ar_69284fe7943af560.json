@@ -1,0 +1,21 @@
+{
+  "mode": "translated",
+  "schema_version": "songdna_v1",
+  "prompt_version": "lyric_translation_v3",
+  "cache_key": "69284fe7943af56073f2dcc8cc7a973e76347ff270e8e29573795833945e50d6",
+  "track_id": 14581,
+  "language": "ar",
+  "source_language": "en",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+  "lyrics_text": "لا أعلم إن كنت تستطيع سماعي.",
+  "synced_lines": [
+    {
+      "start_s": 28.54,
+      "end_s": 29.94,
+      "text": "لا أعلم إن كنت تستطيع سماعي.",
+      "words": []
+    }
+  ],
+  "latency_seconds": 0.4803,
+  "generated_at_utc": "2026-12-19T10:34:05.734772+00:00"
+}

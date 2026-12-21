@@ -1,0 +1,204 @@
+{
+  "schema": "whisper_music_v5",
+  "model_id": "Systran/faster-whisper-small",
+  "runtime": "cpu:int8",
+  "has_vocals": true,
+  "detected_language": "es",
+  "lyrics_text": "Música\nYo no soy hombre gigante\nTodo malo va a distarte a mí\nDicen que el guetino\nComo dice yo\nPicado en la compra\n¡Vamos a la tarde!",
+  "synced_lines": [
+    {
+      "start_s": 1.56,
+      "end_s": 2.4,
+      "text": "Música",
+      "words": [
+        {
+          "s": 1.56,
+          "e": 2.4,
+          "w": "Música"
+        }
+      ]
+    },
+    {
+      "start_s": 16.0,
+      "end_s": 17.8,
+      "text": "Yo no soy hombre gigante",
+      "words": [
+        {
+          "s": 15.66,
+          "e": 16.08,
+          "w": "Yo"
+        },
+        {
+          "s": 16.08,
+          "e": 16.28,
+          "w": "no"
+        },
+        {
+          "s": 16.28,
+          "e": 16.64,
+          "w": "soy"
+        },
+        {
+          "s": 16.64,
+          "e": 17.04,
+          "w": "hombre"
+        },
+        {
+          "s": 17.04,
+          "e": 17.8,
+          "w": "gigante"
+        }
+      ]
+    },
+    {
+      "start_s": 17.8,
+      "end_s": 19.6,
+      "text": "Todo malo va a distarte a mí",
+      "words": [
+        {
+          "s": 17.8,
+          "e": 18.2,
+          "w": "Todo"
+        },
+        {
+          "s": 18.2,
+          "e": 18.5,
+          "w": "malo"
+        },
+        {
+          "s": 18.5,
+          "e": 18.68,
+          "w": "va"
+        },
+        {
+          "s": 18.68,
+          "e": 18.84,
+          "w": "a"
+        },
+        {
+          "s": 18.84,
+          "e": 19.34,
+          "w": "distarte"
+        },
+        {
+          "s": 19.34,
+          "e": 19.56,
+          "w": "a"
+        },
+        {
+          "s": 19.56,
+          "e": 19.6,
+          "w": "mí"
+        }
+      ]
+    },
+    {
+      "start_s": 20.64,
+      "end_s": 22.64,
+      "text": "Dicen que el guetino",
+      "words": [
+        {
+          "s": 20.64,
+          "e": 21.48,
+          "w": "Dicen"
+        },
+        {
+          "s": 21.48,
+          "e": 21.72,
+          "w": "que"
+        },
+        {
+          "s": 21.72,
+          "e": 21.9,
+          "w": "el"
+        },
+        {
+          "s": 21.9,
+          "e": 22.64,
+          "w": "guetino"
+        }
+      ]
+    },
+    {
+      "start_s": 22.64,
+      "end_s": 25.06,
+      "text": "Como dice yo",
+      "words": [
+        {
+          "s": 22.64,
+          "e": 23.82,
+          "w": "Como"
+        },
+        {
+          "s": 23.82,
+          "e": 24.36,
+          "w": "dice"
+        },
+        {
+          "s": 24.36,
+          "e": 25.06,
+          "w": "yo"
+        }
+      ]
+    },
+    {
+      "start_s": 26.0,
+      "end_s": 27.42,
+      "text": "Picado en la compra",
+      "words": [
+        {
+          "s": 25.86,
+          "e": 26.28,
+          "w": "Picado"
+        },
+        {
+          "s": 26.28,
+          "e": 26.72,
+          "w": "en"
+        },
+        {
+          "s": 26.72,
+          "e": 26.88,
+          "w": "la"
+        },
+        {
+          "s": 26.88,
+          "e": 27.42,
+          "w": "compra"
+        }
+      ]
+    },
+    {
+      "start_s": 27.42,
+      "end_s": 29.38,
+      "text": "¡Vamos a la tarde!",
+      "words": [
+        {
+          "s": 27.42,
+          "e": 28.4,
+          "w": "¡Vamos"
+        },
+        {
+          "s": 28.4,
+          "e": 28.52,
+          "w": "a"
+        },
+        {
+          "s": 28.52,
+          "e": 28.7,
+          "w": "la"
+        },
+        {
+          "s": 28.7,
+          "e": 29.38,
+          "w": "tarde!"
+        }
+      ]
+    }
+  ],
+  "vocal_duration_s": 12.24,
+  "word_count": 28,
+  "reason": "ok",
+  "latency_seconds": 7.5753,
+  "generated_at_utc": "2026-12-18T14:43:04.974239+00:00"
+}

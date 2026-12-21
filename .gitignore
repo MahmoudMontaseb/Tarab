@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+
+# Compiled local inference runtimes and platform shortcuts
+bin_gpu/
+*.dll
+*.exe
+*.lnk
+*.log
+.env
+
+# Full FMA audio, archives, and large local caches (never commit 8 GB audio/archives)
+data/
+*.mp3
+*.wav
+*.flac
+*.zip
+*.zip.part
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Keep small self-contained Creative Commons demo clips tracked inside demo_data/
+!demo_data/
+!demo_data/**
+!demo_data/audio/**/*.mp3
+
+# Ignore raw screen recordings (keep only the final edited GitHub demo video if placed here)
+*.mp4
+*.mkv
+*.mov
+*.webm
+!tarb_demo_final.mp4
+!tarb_demo_final.srt
