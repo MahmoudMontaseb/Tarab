@@ -2,9 +2,15 @@
 
 # Tarb (طرب): Offline Content-Based Music Recommendation
 
+> **Research Paper / Abstract:** [TarbAbV2.pdf](docs/TarbAbV2.pdf)
+
 Tarb is a local, offline music recommendation and acoustic analysis system. Instead of relying on user listening history, playlists, or streaming metadata, it analyzes 30-second raw audio clips directly to recommend acoustically similar tracks, visualize their musical profile, and display live synced lyrics.
 
 Everything runs on `127.0.0.1` with no external API keys, no cloud calls, and no CDN assets.
+
+## Demo
+
+<!-- Drag and drop tarb_demo_final.mp4 here in the GitHub README editor to embed the inline video player -->
 
 ## Project Features
 
